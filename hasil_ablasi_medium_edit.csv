@@ -1,0 +1,1312 @@
+id,original_text,hasil_minimal_edit,raw_output,model_requested,model_returned,provider,temperature,finish_reason,prompt_tokens,completion_tokens,response_id,timestamp_utc,error,prompt
+37687,"Major Daddy mengatakan „wilajah udara R I. dari Sabang sampai Merauke siang dan malam kini didjaga dengan keras, terlebih² daerah² perbatasan"".","Mayor Daddy mengatakan ""wilayah udara RI dari Sabang sampai Merauke siang dan malam kini dijaga dengan keras, terlebih-lebih daerah-daerah perbatasan"".","Mayor Daddy mengatakan ""wilayah udara RI dari Sabang sampai Merauke siang dan malam kini dijaga dengan keras, terlebih-lebih daerah-daerah perbatasan"".",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,206,1618,gen-1796644822-12IZ1KGdlgrFwWpxqb5M,2026-12-07T12:00:35+00:00,,"Informasi Artikel:
+- Judul Artikel: Penerbangan Gelap Diperbatasan RI
+- Koran: Bintang Timur
+- Tanggal Publikasi: 1/15/1963
+- Halaman: 1
+
+Teks:
+""Major Daddy mengatakan „wilajah udara R I. dari Sabang sampai Merauke siang dan malam kini didjaga dengan keras, terlebih² daerah² perbatasan"".""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37726,"Persatuan Wartawan Indonesia Djakarta telah menjampaikan pernjataan penjesalan sedalam2nja kepada P M. Singapura Lee Kwan Joe Duta Besar Ingeris di Djakarta berhubung dengan terdjadinja peristiwa penahanan atas diri wartawan S. Tahsin, anggota PWI Djakarta, oleh Polisi Singapura beberapa hari jl.","Persatuan Wartawan Indonesia Jakarta telah menyampaikan pernyataan penyesalan sedalam-dalamnya kepada PM Singapura Lee Kwan Joe Duta Besar Inggris di Jakarta berhubung dengan terjadinya peristiwa penahanan atas diri wartawan S. Tahsin, anggota PWI Jakarta, oleh Polisi Singapura beberapa hari yang lalu.","Persatuan Wartawan Indonesia Jakarta telah menyampaikan pernyataan penyesalan sedalam-dalamnya kepada PM Singapura Lee Kwan Joe Duta Besar Inggris di Jakarta berhubung dengan terjadinya peristiwa penahanan atas diri wartawan S. Tahsin, anggota PWI Jakarta, oleh Polisi Singapura beberapa hari yang lalu.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,251,35267,gen-1796644835-uFnlSOzT1IFjPpuKHqYx,2026-12-07T12:04:52+00:00,,"Informasi Artikel:
+- Judul Artikel: PWI Djakarta njatakan penjesalan dan dukung protes Panitia KWAA
+- Koran: Bintang Timur
+- Tanggal Publikasi: 1/15/1963
+- Halaman: 1
+
+Teks:
+""Persatuan Wartawan Indonesia Djakarta telah menjampaikan pernjataan penjesalan sedalam2nja kepada P M. Singapura Lee Kwan Joe Duta Besar Ingeris di Djakarta berhubung dengan terdjadinja peristiwa penahanan atas diri wartawan S. Tahsin, anggota PWI Djakarta, oleh Polisi Singapura beberapa hari jl.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37730,"Tahsin jang berangkat keluar negeri sebagai salah seorang Sekdjen Panitia Nasional KWAA guna mendjalankan tugas dalam rangka akan diselenggarakannja KWAA itl, singgah di Singapura dgn paspor sjah memiliki visa gransit pula.","Tahsin yang berangkat ke luar negeri sebagai salah seorang Sekjen Panitia Nasional KWAA guna menjalankan tugas dalam rangka akan diselenggarakannya KWAA itu, singgah di Singapura dengan paspor sah memiliki visa transit pula.","Tahsin yang berangkat ke luar negeri sebagai salah seorang Sekjen Panitia Nasional KWAA guna menjalankan tugas dalam rangka akan diselenggarakannya KWAA itu, singgah di Singapura dengan paspor sah memiliki visa transit pula.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,233,1338,gen-1796645093-YNwXNljyIranqH68Wr2l,2026-12-07T12:05:04+00:00,,"Informasi Artikel:
+- Judul Artikel: PWI Djakarta njatakan penjesalan dan dukung protes Panitia KWAA
+- Koran: Bintang Timur
+- Tanggal Publikasi: 1/15/1963
+- Halaman: 1
+
+Teks:
+""Tahsin jang berangkat keluar negeri sebagai salah seorang Sekdjen Panitia Nasional KWAA guna mendjalankan tugas dalam rangka akan diselenggarakannja KWAA itl, singgah di Singapura dgn paspor sjah memiliki visa gransit pula.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37741,"Pada waktu Djalal Abdoh menerima para wakil kaum demonstran itu, hadir pula kepala polisi Irian Barat Dr Sen. residen Kota Baru Robertson, kepala polisi Kota Baru Myo Myt dan P E. Karamo jang bertindak selaku djuru bahasa Kepala demonstran J.Ouwe menjatakan di depan rakjat bahwa Abdoh setjara baik telah menerima pernjataan kaum demonstran dan berdjanji bahwa kepala Untea itu akan mengawalkannja kepada Sekdjen PBB, U Thant.","Pada waktu Djalal Abdoh menerima para wakil kaum demonstran itu, hadir pula kepala polisi Irian Barat Dr Sen. residen Kota Baru Robertson, kepala polisi Kota Baru Myo Myt dan P E. Karamo yang bertindak selaku juru bahasa Kepala demonstran J.Ouwe menyatakan di depan rakyat bahwa Abdoh secara baik telah menerima pernyataan kaum demonstran dan berjanji bahwa kepala Untea itu akan mengawalkannya kepada Sekjen PBB, U Thant.","Pada waktu Djalal Abdoh menerima para wakil kaum demonstran itu, hadir pula kepala polisi Irian Barat Dr Sen. residen Kota Baru Robertson, kepala polisi Kota Baru Myo Myt dan P E. Karamo yang bertindak selaku juru bahasa Kepala demonstran J.Ouwe menyatakan di depan rakyat bahwa Abdoh secara baik telah menerima pernyataan kaum demonstran dan berjanji bahwa kepala Untea itu akan mengawalkannya kepada Sekjen PBB, U Thant.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,308,1149,gen-1796645104-KFCxWvlt0zC16gFQnFeB,2026-12-07T12:05:14+00:00,,"Informasi Artikel:
+- Judul Artikel: Demonstrasi Rakjat Irian B kemukakan lima tuntuntanDjalal Abdoh djanji akan kawatkan pernjataan demonstran kepada Sekdjen PBB
+- Koran: Bintang Timur
+- Tanggal Publikasi: 1/15/1963
+- Halaman: 1
+
+Teks:
+""Pada waktu Djalal Abdoh menerima para wakil kaum demonstran itu, hadir pula kepala polisi Irian Barat Dr Sen. residen Kota Baru Robertson, kepala polisi Kota Baru Myo Myt dan P E. Karamo jang bertindak selaku djuru bahasa Kepala demonstran J.Ouwe menjatakan di depan rakjat bahwa Abdoh setjara baik telah menerima pernjataan kaum demonstran dan berdjanji bahwa kepala Untea itu akan mengawalkannja kepada Sekdjen PBB, U Thant.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39582,"Adams telah mempelopori politik penguasaan AS, atas pulau Karibia, termasuk Kuba Pada tahun jl.","Adams telah memelopori politik penguasaan AS, atas pulau Karibia, termasuk Kuba pada tahun y.l.","Adams telah memelopori politik penguasaan AS, atas pulau Karibia, termasuk Kuba pada tahun y.l.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,187,12637,gen-1796645114-wYVDMFpXzEXQMeHAX9D3,2026-12-07T12:06:49+00:00,,"Informasi Artikel:
+- Judul Artikel: Kuba
+- Koran: Bintang Timur
+- Tanggal Publikasi: 1/15/1963
+- Halaman: 2
+
+Teks:
+""Adams telah mempelopori politik penguasaan AS, atas pulau Karibia, termasuk Kuba Pada tahun jl.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39588,Tetapi jang tidak bisa faham adalah AS sendiri.,Tetapi yang tidak bisa paham adalah AS sendiri.,Tetapi yang tidak bisa paham adalah AS sendiri.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,176,495,gen-1796645210-Nkq2aJmkjHxXO6Wcs5ur,2026-12-07T12:06:56+00:00,,"Informasi Artikel:
+- Judul Artikel: Kuba
+- Koran: Bintang Timur
+- Tanggal Publikasi: 1/15/1963
+- Halaman: 2
+
+Teks:
+""Tetapi jang tidak bisa faham adalah AS sendiri.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39776,"Orang mustilah menjapu bersih segala pangkalan militer imperialis dan semua manifestasi imperialis"" Demikian Bakary.","Orang mustilah menyapu bersih segala pangkalan militer imperialis dan semua manifestasi imperialis"" Demikian Bakary.","""Orang mustilah menyapu bersih segala pangkalan militer imperialis dan semua manifestasi imperialis"" Demikian Bakary.""",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,226,1797,gen-1796645216-ypOInVQf7BnN4dndblUb,2026-12-07T12:07:09+00:00,,"Informasi Artikel:
+- Judul Artikel: Hantjurkan semua komplotan imperialis utk tjapai kebebasan total di Afrika - Bebaskan rakjat Afrika dari kolonialisme maupunneo-kolonialisme AS
+- Koran: Bintang Timur
+- Tanggal Publikasi: 4/18/1963
+- Halaman: 1
+
+Teks:
+""Orang mustilah menjapu bersih segala pangkalan militer imperialis dan semua manifestasi imperialis"" Demikian Bakary.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37868,Hanja oleh GURU2 NEGERI Perlu diterangkan bahwa menurut instruksi panitia aksi rapat2 itu hanja dilakukan oleh guru2 negeri sadja.,Hanya oleh GURU-GURU NEGERI Perlu diterangkan bahwa menurut instruksi panitia aksi rapat-rapat itu hanya dilakukan oleh guru-guru negeri saja.,Hanya oleh GURU-GURU NEGERI Perlu diterangkan bahwa menurut instruksi panitia aksi rapat-rapat itu hanya dilakukan oleh guru-guru negeri saja.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,227,1080,gen-1796645230-8jA4zOCkKz5PEOWgd2dA,2026-12-07T12:07:19+00:00,,"Informasi Artikel:
+- Judul Artikel: Guru2 Didjakarta adakan rapat serentak “Kabinet agar segera bersidang” untuk bitjarakan ttg perbaikan nasib.
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 1
+
+Teks:
+""Hanja oleh GURU2 NEGERI Perlu diterangkan bahwa menurut instruksi panitia aksi rapat2 itu hanja dilakukan oleh guru2 negeri sadja.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37882,Demikian al beberapa keputusan rapat pleno Gerakan Mahasiswa Indonesia Tjabang Jogja.,Demikian a.l. beberapa keputusan rapat pleno Gerakan Mahasiswa Indonesia Cabang Jogja.,Demikian a.l. beberapa keputusan rapat pleno Gerakan Mahasiswa Indonesia Cabang Jogja.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,191,1581,gen-1796645239-mBXKetVkATFut526GdxB,2026-12-07T12:07:32+00:00,,"Informasi Artikel:
+- Judul Artikel: Germindo Siap Bantu usaha2 alat negara
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 1
+
+Teks:
+""Demikian al beberapa keputusan rapat pleno Gerakan Mahasiswa Indonesia Tjabang Jogja.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37893,"Sementara itu, pesawat garuda jang itu djuga telah bertolak kembali ke tanah airnja.","Sementara itu, pesawat Garuda yang itu juga telah bertolak kembali ke tanah airnya.","Sementara itu, pesawat Garuda yang itu juga telah bertolak kembali ke tanah airnya.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,192,949,gen-1796645253-IvkeBCXSqEjxucCq0SZb,2026-12-07T12:07:41+00:00,,"Informasi Artikel:
+- Judul Artikel: DUBES Jones & Tengku Ke Tokyo
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 1
+
+Teks:
+""Sementara itu, pesawat garuda jang itu djuga telah bertolak kembali ke tanah airnja.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37904,"Sementara itu, ketua partai persatuan demokrasi, partai beroposisi lainnja supaja pemerintah mengadakan suatu pemilhan umum sebelum Malaysia dibentuk Dr. LIim Chong mengatakan para pemiluh harus diberi kesempatan untuk menjatakan pendapat mereka terhadap Malaysia, jang menurut rentjana akan dibentuk pada tanggal 31 Agustus jad.","Sementara itu, ketua Partai Persatuan Demokrasi, partai beroposisi lainnya supaya pemerintah mengadakan suatu pemilihan umum sebelum Malaysia dibentuk Dr. Lim Chong mengatakan para pemilih harus diberi kesempatan untuk menyatakan pendapat mereka terhadap Malaysia, yang menurut rencana akan dibentuk pada tanggal 31 Agustus yad.","Sementara itu, ketua Partai Persatuan Demokrasi, partai beroposisi lainnya supaya pemerintah mengadakan suatu pemilihan umum sebelum Malaysia dibentuk Dr. Lim Chong mengatakan para pemilih harus diberi kesempatan untuk menyatakan pendapat mereka terhadap Malaysia, yang menurut rencana akan dibentuk pada tanggal 31 Agustus yad.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,255,2803,gen-1796645261-4eMn26tbUOw8J5mxURda,2026-12-07T12:08:01+00:00,,"Informasi Artikel:
+- Judul Artikel: Suara gegap: ,,Malaysia - No No, No!"" : Malaysia Persekongkolan Tengku-PM Lee dan Barat
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 1
+
+Teks:
+""Sementara itu, ketua partai persatuan demokrasi, partai beroposisi lainnja supaja pemerintah mengadakan suatu pemilhan umum sebelum Malaysia dibentuk Dr. LIim Chong mengatakan para pemiluh harus diberi kesempatan untuk menjatakan pendapat mereka terhadap Malaysia, jang menurut rentjana akan dibentuk pada tanggal 31 Agustus jad.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37912,Hal ini diemukakan Prijono tgl 22 mei Jang lalu di Denpasar didepan lebih kurang 5 00 orang guru2 SR SLP. SLA para peladjar dan mahasiswa serta delegasi RKS pegawai negeri setempat.,"Hal ini dikemukakan Prijono tanggal 22 Mei yang lalu di Denpasar di depan lebih kurang 500 orang guru-guru SR, SLP, SLA, para pelajar dan mahasiswa serta delegasi RKS pegawai negeri setempat.","Hal ini dikemukakan Prijono tanggal 22 Mei yang lalu di Denpasar di depan lebih kurang 500 orang guru-guru SR, SLP, SLA, para pelajar dan mahasiswa serta delegasi RKS pegawai negeri setempat.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,225,3294,gen-1796645281-Df0XyWDLJN6zy9zIKYnd,2026-12-07T12:08:25+00:00,,"Informasi Artikel:
+- Judul Artikel: Prijono Didepan gara2 di Bali
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 1
+
+Teks:
+""Hal ini diemukakan Prijono tgl 22 mei Jang lalu di Denpasar didepan lebih kurang 5 00 orang guru2 SR SLP. SLA para peladjar dan mahasiswa serta delegasi RKS pegawai negeri setempat.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37920,"Sesampinja di Bukares rombongan artis  amateur mahasiswa mancanegara itu (diantaranya mahasiswa  konservatorium di Berlin dan Praha) dipersatukan dengan mahasiswa  Indonesia jang beladjar di Bukares dan ditempatkan menjadi satu ensemble tari; dan penampilan jang boleh dibanggakan, berjumlah seluruhnja 46 orang di bawah pimpinan Subroto K Atmodjo.","Sesampainya di Bukares rombongan artis amatir mahasiswa mancanegara itu (di antaranya mahasiswa konservatorium di Berlin dan Praha) dipersatukan dengan mahasiswa Indonesia yang belajar di Bukares dan ditempatkan menjadi satu ansambel tari; dan penampilan yang boleh dibanggakan, berjumlah seluruhnya 46 orang di bawah pimpinan Subroto K Atmodjo.","Sesampainya di Bukares rombongan artis amatir mahasiswa mancanegara itu (di antaranya mahasiswa konservatorium di Berlin dan Praha) dipersatukan dengan mahasiswa Indonesia yang belajar di Bukares dan ditempatkan menjadi satu ansambel tari; dan penampilan yang boleh dibanggakan, berjumlah seluruhnya 46 orang di bawah pimpinan Subroto K Atmodjo.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,275,1210,gen-1796645305-0HwOOS4tXhR5v4sB6pAq,2026-12-07T12:08:33+00:00,,"Informasi Artikel:
+- Judul Artikel: Artis2 Indonesia di Eropa berkumpul di Bukares Meriahkan perajaan kembalinja Irian B. dlm kekuasaan RI
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 1
+
+Teks:
+""Sesampinja di Bukares rombongan artis  amateur mahasiswa mancanegara itu (diantaranya mahasiswa  konservatorium di Berlin dan Praha) dipersatukan dengan mahasiswa  Indonesia jang beladjar di Bukares dan ditempatkan menjadi satu ensemble tari; dan penampilan jang boleh dibanggakan, berjumlah seluruhnja 46 orang di bawah pimpinan Subroto K Atmodjo.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37934,"Wampa , Wakil Ketua DPA Sartono S. H dan rombongan jang terdiri antar alain dari beberapa anggota DPA hari senin telah berangkat kunjungan kerja di Djawa Barat, jang dulu pernah dikuasai oleh gerombolan DITII untuk sealma beberapa hari atas undangan Kodam VI Siliwangi Wampa Sartono S. H dan rombongan ditunggu kembal kedatangannja di Djawabarat hari Djumaat jang akan datang sesuai dikabarkan sekretariat.","Wampa, Wakil Ketua DPA Sartono S.H. dan rombongan yang terdiri antara lain dari beberapa anggota DPA hari Senin telah berangkat kunjungan kerja di Jawa Barat, yang dulu pernah dikuasai oleh gerombolan DI/TII untuk selama beberapa hari atas undangan Kodam VI Siliwangi Wampa Sartono S.H. dan rombongan ditunggu kembali kedatangannya di Jawa Barat hari Jumat yang akan datang sesuai dikabarkan sekretariat.","Wampa, Wakil Ketua DPA Sartono S.H. dan rombongan yang terdiri antara lain dari beberapa anggota DPA hari Senin telah berangkat kunjungan kerja di Jawa Barat, yang dulu pernah dikuasai oleh gerombolan DI/TII untuk selama beberapa hari atas undangan Kodam VI Siliwangi Wampa Sartono S.H. dan rombongan ditunggu kembali kedatangannya di Jawa Barat hari Jumat yang akan datang sesuai dikabarkan sekretariat.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,288,2532,gen-1796645313-IizEfae3ZpnM2XTLPDvC,2026-12-07T12:08:51+00:00,,"Informasi Artikel:
+- Judul Artikel: Wampa Sartono S.H. Menindjau Daerah Bekas Pengatjauan DUTII
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 1
+
+Teks:
+""Wampa , Wakil Ketua DPA Sartono S. H dan rombongan jang terdiri antar alain dari beberapa anggota DPA hari senin telah berangkat kunjungan kerja di Djawa Barat, jang dulu pernah dikuasai oleh gerombolan DITII untuk sealma beberapa hari atas undangan Kodam VI Siliwangi Wampa Sartono S. H dan rombongan ditunggu kembal kedatangannja di Djawabarat hari Djumaat jang akan datang sesuai dikabarkan sekretariat.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37958,"RRT dengan resmi telah menyerahkan sebuah djalan raja baru kepada Pemerintah Laos, demikian diberitakan setiawan Phaoui Saly ke pandumaan.","RRT dengan resmi telah menyerahkan sebuah jalan raya baru kepada Pemerintah Laos, demikian diberitakan setiawan Phaoui Saly ke pandumaan.","RRT dengan resmi telah menyerahkan sebuah jalan raya baru kepada Pemerintah Laos, demikian diberitakan setiawan Phaoui Saly ke pandumaan.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,209,1013,gen-1796645331-X13c9MqGH43ftoX1BxJa,2026-12-07T12:09:00+00:00,,"Informasi Artikel:
+- Judul Artikel: RRT Serahkan Djalan Raja Baru Kepada Pem.Laos.
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 1
+
+Teks:
+""RRT dengan resmi telah menyerahkan sebuah djalan raja baru kepada Pemerintah Laos, demikian diberitakan setiawan Phaoui Saly ke pandumaan.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39837,"Disamping terdakwa, djuga beberapa tukang tadahnja telah didjatuhi hukuman pertjobaan, Dalam perkara tsb, terdakwa dibela oleh pengatjara Nanny Razak SH dari Djakarta.","Di samping terdakwa, juga beberapa tukang tadahnya telah dijatuhi hukuman percobaan, dalam perkara tersebut, terdakwa dibela oleh pengacara Nanny Razak, S.H. dari Jakarta.","Di samping terdakwa, juga beberapa tukang tadahnya telah dijatuhi hukuman percobaan, dalam perkara tersebut, terdakwa dibela oleh pengacara Nanny Razak, S.H. dari Jakarta.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,220,12178,gen-1796645341-i0wtLGkybG3gE0POneCJ,2026-12-07T12:10:34+00:00,,"Informasi Artikel:
+- Judul Artikel: Tjatut Nama Buruh untuk Kain Batik
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 2
+
+Teks:
+""Disamping terdakwa, djuga beberapa tukang tadahnja telah didjatuhi hukuman pertjobaan, Dalam perkara tsb, terdakwa dibela oleh pengatjara Nanny Razak SH dari Djakarta.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39879,"Ke Sukabumi 1 ton beras, 100 kg susu bubuk dan lebih kurang 800 potong pakaian.","Ke Sukabumi 1 ton beras, 100 kg susu bubuk dan lebih kurang 800 potong pakaian.","Ke Sukabumi 1 ton beras, 100 kg susu bubuk dan lebih kurang 800 potong pakaian.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,203,2259,gen-1796645435-VZ4DIdFZOr7BEvW2Omnr,2026-12-07T12:10:53+00:00,,"Informasi Artikel:
+- Judul Artikel: PMI Bantu Para Korban Pengrusakan di Djabar
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 2
+
+Teks:
+""Ke Sukabumi 1 ton beras, 100 kg susu bubuk dan lebih kurang 800 potong pakaian.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39914,"(5) Menteri Perdagangan dengan persetudjuan Wakil Menteri Pertama Bidang Keuangan dan Wakil2 Menteri Pertama lain jg bersangkutan, dapat menetapkan bahwa sebagian atau seluruhnja, Hasil Perdagangan Negara dapat dikembalikan atau tdk dipungut sama sekali, untuk memperkuat alat produksi atau alat distribusi jang tertentu.","(5) Menteri Perdagangan dengan persetujuan Wakil Menteri Pertama Bidang Keuangan dan Wakil-Wakil Menteri Pertama lain yang bersangkutan, dapat menetapkan bahwa sebagian atau seluruhnya, Hasil Perdagangan Negara dapat dikembalikan atau tidak dipungut sama sekali, untuk memperkuat alat produksi atau alat distribusi yang tertentu.","""(5) Menteri Perdagangan dengan persetujuan Wakil Menteri Pertama Bidang Keuangan dan Wakil-Wakil Menteri Pertama lain yang bersangkutan, dapat menetapkan bahwa sebagian atau seluruhnya, Hasil Perdagangan Negara dapat dikembalikan atau tidak dipungut sama sekali, untuk memperkuat alat produksi atau alat distribusi yang tertentu.""",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,263,1313,gen-1796645453-yvTGuNTbgqfmDuCdJbol,2026-12-07T12:11:03+00:00,,"Informasi Artikel:
+- Judul Artikel: Pemerintah tetapkan 14 Peraturan (II): Peraturan Pemerintah No 20/1963 Tentang Kebidjaksanaan dibidang harga""
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 2
+
+Teks:
+""(5) Menteri Perdagangan dengan persetudjuan Wakil Menteri Pertama Bidang Keuangan dan Wakil2 Menteri Pertama lain jg bersangkutan, dapat menetapkan bahwa sebagian atau seluruhnja, Hasil Perdagangan Negara dapat dikembalikan atau tdk dipungut sama sekali, untuk memperkuat alat produksi atau alat distribusi jang tertentu.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39915,"(6) Djika dipandang perlu, maka Menteri Perdagangan dan Menteri Urusan Pendapatan, Pembiajaan dan Pengawasan mengatur setjara penetapan dan penagihan Hasil Perdagangan Negara dalam peraturan tersendiri.","(6) Jika dipandang perlu, maka Menteri Perdagangan dan Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan mengatur secara penetapan dan penagihan Hasil Perdagangan Negara dalam peraturan tersendiri.","(6) Jika dipandang perlu, maka Menteri Perdagangan dan Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan mengatur secara penetapan dan penagihan Hasil Perdagangan Negara dalam peraturan tersendiri.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,245,529,gen-1796645464-uzti4n3oAiGFVDrd6djx,2026-12-07T12:11:09+00:00,,"Informasi Artikel:
+- Judul Artikel: Pemerintah tetapkan 14 Peraturan (II): Peraturan Pemerintah No 20/1963 Tentang Kebidjaksanaan dibidang harga""
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 2
+
+Teks:
+""(6) Djika dipandang perlu, maka Menteri Perdagangan dan Menteri Urusan Pendapatan, Pembiajaan dan Pengawasan mengatur setjara penetapan dan penagihan Hasil Perdagangan Negara dalam peraturan tersendiri.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39924,"Djadi dalam hal Ini tidak ada perbedaan antara djumlah uang bea-masuk menurut tarip lama jang terikat Akan tetapi, djika barang itu dulu tarip bea-masuknja terikat pada 0% dan sekarang termasuk dalam golongan II baru, ma kas djumlah bea-masuknja tarip dasar baru untuk setiap harga 1 US $ C & F mendjadi Rp 270 Oleh karena tarip lama jg terikat masih berlaku untuk barang itu, maka djuga sesudah tanggal 27 Mei 1963 djumlah bea-masuk buat barang itu tetap harus Rp 0 Dan andalkata, tarip bea-masuknja terikat Itu dulu berdjumlah 20% maka djumlah uang bea-masuk jang boleh dipungut sesudah 27 Mei 1963 mengenai barang Itu untuk setiap harga 1 US $ C & F adalah tetap 20% dari Rp 45- atau Rp.9,- Retribusi chusus LAAPLN Untuk mentjapal tudjuan pemerintah dalam rangka pelaksanaan Deklarasi Ekenomi maka djumlah perbedaan antara djumlah uang bea-matuk menurut tarip dasar Jang baru dan djumah uang beamasuk menurut tarip lama Jang terikat, harus dipungut djuga dalam bentuk pungutan baru jang dinamakan ""Retribusi chusus LAAPLN Terang kiranja, bahwa Retribusi chusus LAAPLN itu hanja dikenakan dalam hal impor barang, jang hanja dikenakan bea-masuk menurut tarip lama jang terikat, akan tetapi sedjak 27 Mel 1963 termasuk dalam golongan II atau II baru Dan djumlah uang Retribusi chusus LAAPLN tersebut selalu dapat ditetapkan dengan djalan menghitung: a. berapa djumlah uang bea-masuk, djika dibea menurut tarip dasar jang baru, b. berapa djumlah uang bea-masuk djika dibea menurut tarip lama Jang terikat.","Jadi dalam hal ini tidak ada perbedaan antara jumlah uang bea masuk menurut tarif lama yang terikat. Akan tetapi, jika barang itu dulu tarif bea masuknya terikat pada 0% dan sekarang termasuk dalam golongan II baru, maka jumlah bea masuknya tarif dasar baru untuk setiap harga 1 US$ C & F menjadi Rp 270. Oleh karena tarif lama yang terikat masih berlaku untuk barang itu, maka juga sesudah tanggal 27 Mei 1963 jumlah bea masuk buat barang itu tetap harus Rp 0. Dan andaikata, tarif bea masuknya terikat itu dulu berjumlah 20% maka jumlah uang bea masuk yang boleh dipungut sesudah 27 Mei 1963 mengenai barang itu untuk setiap harga 1 US$ C & F adalah tetap 20% dari Rp 45,- atau Rp 9,-. Retribusi khusus LAAPLN. Untuk mencapai tujuan pemerintah dalam rangka pelaksanaan Deklarasi Ekonomi maka jumlah perbedaan antara jumlah uang bea masuk menurut tarif dasar yang baru dan jumlah uang bea masuk menurut tarif lama yang terikat, harus dipungut juga dalam bentuk pungutan baru yang dinamakan ""Retribusi khusus LAAPLN"". Terang kiranya, bahwa Retribusi khusus LAAPLN itu hanya dikenakan dalam hal impor barang, yang hanya dikenakan bea masuk menurut tarif lama yang terikat, akan tetapi sejak 27 Mei 1963 termasuk dalam golongan II atau II baru. Dan jumlah uang Retribusi khusus LAAPLN tersebut selalu dapat ditetapkan dengan jalan menghitung: a. berapa jumlah uang bea masuk, jika dibea menurut tarif dasar yang baru, b. berapa jumlah uang bea masuk jika dibea menurut tarif lama yang terikat.","Jadi dalam hal ini tidak ada perbedaan antara jumlah uang bea masuk menurut tarif lama yang terikat. Akan tetapi, jika barang itu dulu tarif bea masuknya terikat pada 0% dan sekarang termasuk dalam golongan II baru, maka jumlah bea masuknya tarif dasar baru untuk setiap harga 1 US$ C & F menjadi Rp 270. Oleh karena tarif lama yang terikat masih berlaku untuk barang itu, maka juga sesudah tanggal 27 Mei 1963 jumlah bea masuk buat barang itu tetap harus Rp 0. Dan andaikata, tarif bea masuknya terikat itu dulu berjumlah 20% maka jumlah uang bea masuk yang boleh dipungut sesudah 27 Mei 1963 mengenai barang itu untuk setiap harga 1 US$ C & F adalah tetap 20% dari Rp 45,- atau Rp 9,-. Retribusi khusus LAAPLN. Untuk mencapai tujuan pemerintah dalam rangka pelaksanaan Deklarasi Ekonomi maka jumlah perbedaan antara jumlah uang bea masuk menurut tarif dasar yang baru dan jumlah uang bea masuk menurut tarif lama yang terikat, harus dipungut juga dalam bentuk pungutan baru yang dinamakan ""Retribusi khusus LAAPLN"". Terang kiranya, bahwa Retribusi khusus LAAPLN itu hanya dikenakan dalam hal impor barang, yang hanya dikenakan bea masuk menurut tarif lama yang terikat, akan tetapi sejak 27 Mei 1963 termasuk dalam golongan II atau II baru. Dan jumlah uang Retribusi khusus LAAPLN tersebut selalu dapat ditetapkan dengan jalan menghitung: a. berapa jumlah uang bea masuk, jika dibea menurut tarif dasar yang baru, b. berapa jumlah uang bea masuk jika dibea menurut tarif lama yang terikat.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,590,18377,gen-1796645469-ob5B2cTMf3uXgZDq3Qvg,2026-12-07T12:12:53+00:00,,"Informasi Artikel:
+- Judul Artikel: Perangsang kepada eksportir (II) Bea Masuk tidak lagi dihitung dari harga CIF
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 2
+
+Teks:
+""Djadi dalam hal Ini tidak ada perbedaan antara djumlah uang bea-masuk menurut tarip lama jang terikat Akan tetapi, djika barang itu dulu tarip bea-masuknja terikat pada 0% dan sekarang termasuk dalam golongan II baru, ma kas djumlah bea-masuknja tarip dasar baru untuk setiap harga 1 US $ C & F mendjadi Rp 270 Oleh karena tarip lama jg terikat masih berlaku untuk barang itu, maka djuga sesudah tanggal 27 Mei 1963 djumlah bea-masuk buat barang itu tetap harus Rp 0 Dan andalkata, tarip bea-masuknja terikat Itu dulu berdjumlah 20% maka djumlah uang bea-masuk jang boleh dipungut sesudah 27 Mei 1963 mengenai barang Itu untuk setiap harga 1 US $ C & F adalah tetap 20% dari Rp 45- atau Rp.9,- Retribusi chusus LAAPLN Untuk mentjapal tudjuan pemerintah dalam rangka pelaksanaan Deklarasi Ekenomi maka djumlah perbedaan antara djumlah uang bea-matuk menurut tarip dasar Jang baru dan djumah uang beamasuk menurut tarip lama Jang terikat, harus dipungut djuga dalam bentuk pungutan baru jang dinamakan ""Retribusi chusus LAAPLN Terang kiranja, bahwa Retribusi chusus LAAPLN itu hanja dikenakan dalam hal impor barang, jang hanja dikenakan bea-masuk menurut tarip lama jang terikat, akan tetapi sedjak 27 Mel 1963 termasuk dalam golongan II atau II baru Dan djumlah uang Retribusi chusus LAAPLN tersebut selalu dapat ditetapkan dengan djalan menghitung: a. berapa djumlah uang bea-masuk, djika dibea menurut tarip dasar jang baru, b. berapa djumlah uang bea-masuk djika dibea menurut tarip lama Jang terikat.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39926,Bilamana a) dikurangi dengan b) ada menundjukkan selisih maka selisih itu harus dipungut dalam bentuk Retribusi chusus LAAPLN.,Bilamana a) dikurangi dengan b) ada menunjukkan selisih maka selisih itu harus dipungut dalam bentuk Retribusi khusus LAAPLN.,Bilamana a) dikurangi dengan b) ada menunjukkan selisih maka selisih itu harus dipungut dalam bentuk Retribusi khusus LAAPLN.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,220,606,gen-1796645574-1dPZsqsTmWlHbYLRtkoJ,2026-12-07T12:13:00+00:00,,"Informasi Artikel:
+- Judul Artikel: Perangsang kepada eksportir (II) Bea Masuk tidak lagi dihitung dari harga CIF
+- Koran: Bintang Timur
+- Tanggal Publikasi: 5/29/1963
+- Halaman: 2
+
+Teks:
+""Bilamana a) dikurangi dengan b) ada menundjukkan selisih maka selisih itu harus dipungut dalam bentuk Retribusi chusus LAAPLN.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+37972,"Kalau dalam prakteknja bisa2 jang disediakan itu hanja ditumpangi oleh beberapa orang mahasiswa sadja karena para mahasiswa mau tidak mau karena pertimbangan praktis memakai bus umum, maka bukan sadja Pemerintah sendiri jang rugi tetapi djuga mahasiswa dan masjarakat pada umumnja ikut dirugikan karena demikian Jusuf Bauty, menurut saja tjara memberikan kupon itu adalah lebih tepat Perwira Purel Polisi Kom Djakarta Raya Inspektur Pol tk. I Mahjuddin Siri mengatakan kepada ""BT"" kemarin, bakwa pendaftaran tjalon Brigadir Polisi Wanita sampai kemarin telah mentjapai djumlah 145 orang.","Kalau dalam praktiknya bisa-bisa yang disediakan itu hanya ditumpangi oleh beberapa orang mahasiswa saja karena para mahasiswa mau tidak mau karena pertimbangan praktis memakai bus umum, maka bukan saja Pemerintah sendiri yang rugi tetapi juga mahasiswa dan masyarakat pada umumnya ikut dirugikan karena demikian Jusuf Bauty, menurut saya cara memberikan kupon itu adalah lebih tepat Perwira Purel Polisi Kom Djakarta Raya Inspektur Pol. tk. I Mahjuddin Siri mengatakan kepada ""BT"" kemarin, bahwa pendaftaran calon Brigadir Polisi Wanita sampai kemarin telah mencapai jumlah 145 orang.","""Kalau dalam praktiknya bisa-bisa yang disediakan itu hanya ditumpangi oleh beberapa orang mahasiswa saja karena para mahasiswa mau tidak mau karena pertimbangan praktis memakai bus umum, maka bukan saja Pemerintah sendiri yang rugi tetapi juga mahasiswa dan masyarakat pada umumnya ikut dirugikan karena demikian Jusuf Bauty, menurut saya cara memberikan kupon itu adalah lebih tepat Perwira Purel Polisi Kom Djakarta Raya Inspektur Pol. tk. I Mahjuddin Siri mengatakan kepada ""BT"" kemarin, bahwa pendaftaran calon Brigadir Polisi Wanita sampai kemarin telah mencapai jumlah 145 orang.""",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,307,2362,gen-1796645580-sNIWxRzoIONBd8bUm1aC,2026-12-07T12:13:16+00:00,,"Informasi Artikel:
+- Judul Artikel: Masih ada djalan meringankan beban Rakjat
+- Koran: Bintang Timur
+- Tanggal Publikasi: 6/25/1963
+- Halaman: 2
+
+Teks:
+""Kalau dalam prakteknja bisa2 jang disediakan itu hanja ditumpangi oleh beberapa orang mahasiswa sadja karena para mahasiswa mau tidak mau karena pertimbangan praktis memakai bus umum, maka bukan sadja Pemerintah sendiri jang rugi tetapi djuga mahasiswa dan masjarakat pada umumnja ikut dirugikan karena demikian Jusuf Bauty, menurut saja tjara memberikan kupon itu adalah lebih tepat Perwira Purel Polisi Kom Djakarta Raya Inspektur Pol tk. I Mahjuddin Siri mengatakan kepada ""BT"" kemarin, bakwa pendaftaran tjalon Brigadir Polisi Wanita sampai kemarin telah mentjapai djumlah 145 orang.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38005,"Akirnja sumber tadi menambahkan bahwa akibat dari peramran harga baru tersebut sahaan2 roti, biskuit, nai, kuwe2 dan lain2 jang djumlahnja lebih dari 1000 perusahaan dengan buruhnja jang ribuan djumlahnja akan terpaksa tidak bekerdja, karena tidak sanggup membeli tepung.","Akhirnya sumber tadi menambahkan bahwa akibat dari peramran harga baru tersebut sahaan-sahaan roti, biskuit, nai, kue-kue dan lain-lain yang jumlahnya lebih dari 1000 perusahaan dengan buruhnya yang ribuan jumlahnya akan terpaksa tidak bekerja, karena tidak sanggup membeli tepung.","Akhirnya sumber tadi menambahkan bahwa akibat dari peramran harga baru tersebut sahaan-sahaan roti, biskuit, nai, kue-kue dan lain-lain yang jumlahnya lebih dari 1000 perusahaan dengan buruhnya yang ribuan jumlahnya akan terpaksa tidak bekerja, karena tidak sanggup membeli tepung.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,246,2597,gen-1796645597-hvOz39CMRhJO2DqOiIC5,2026-12-07T12:13:37+00:00,,"Informasi Artikel:
+- Judul Artikel: Perusahaan roti kwalahan menebus tepung terigu
+- Koran: Bintang Timur
+- Tanggal Publikasi: 6/25/1963
+- Halaman: 2
+
+Teks:
+""Akirnja sumber tadi menambahkan bahwa akibat dari peramran harga baru tersebut sahaan2 roti, biskuit, nai, kuwe2 dan lain2 jang djumlahnja lebih dari 1000 perusahaan dengan buruhnja jang ribuan djumlahnja akan terpaksa tidak bekerdja, karena tidak sanggup membeli tepung.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38031,"f. Supaja mendapat penjelasan dan pasti soal2 jang menggantung seperti soal pembajaran tundjangan hajati, pembajaran penuh semua djam kerdja lembur, perluasan pemberian pakain dinas, pelaksanaan formasi tahun 1961, dll.","f. Supaya mendapat penjelasan dan pasti soal-soal yang menggantung seperti soal pembayaran tunjangan hayati, pembayaran penuh semua jam kerja lembur, perluasan pemberian pakaian dinas, pelaksanaan formasi tahun 1961, dll.","f. Supaya mendapat penjelasan dan pasti soal-soal yang menggantung seperti soal pembayaran tunjangan hayati, pembayaran penuh semua jam kerja lembur, perluasan pemberian pakaian dinas, pelaksanaan formasi tahun 1961, dll.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,231,995,gen-1796645617-HBbTC8mlX2CpicEmdPA4,2026-12-07T12:13:46+00:00,,"Informasi Artikel:
+- Judul Artikel: Upah & djaminan sosial buruh KA perlu diperbaiki
+- Koran: Bintang Timur
+- Tanggal Publikasi: 6/25/1963
+- Halaman: 2
+
+Teks:
+""f. Supaja mendapat penjelasan dan pasti soal2 jang menggantung seperti soal pembajaran tundjangan hajati, pembajaran penuh semua djam kerdja lembur, perluasan pemberian pakain dinas, pelaksanaan formasi tahun 1961, dll.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38080,"Sebagaimana diketahui tudjuan pokok KBAA ialah menggalang persatuan buruh Asia-Afrika utk menghantjurkan imperialis, kolonialis dan neo-kolonialis, dan bukan utk perang dingin atau menimbulkan pertentangan perbedaan ideologi Demikian Nardi Sutedjo.","Sebagaimana diketahui tujuan pokok KBAA ialah menggalang persatuan buruh Asia-Afrika untuk menghancurkan imperialis, kolonialis dan neokolonialis, dan bukan untuk perang dingin atau menimbulkan pertentangan perbedaan ideologi. Demikian Nardi Sutedjo.","Sebagaimana diketahui tujuan pokok KBAA ialah menggalang persatuan buruh Asia-Afrika untuk menghancurkan imperialis, kolonialis dan neokolonialis, dan bukan untuk perang dingin atau menimbulkan pertentangan perbedaan ideologi. Demikian Nardi Sutedjo.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,257,2019,gen-1796645626-4QS1yUwSoPOoG1RAnHtM,2026-12-07T12:14:00+00:00,,"Informasi Artikel:
+- Judul Artikel: Sekdjen P.B. Gasblindo: Beras Hancur Dinomor Satukan Kalau Perlu Impor Barang2 Mewah Di Siap
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 12/7/1963
+- Halaman: 2
+
+Teks:
+""Sebagaimana diketahui tudjuan pokok KBAA ialah menggalang persatuan buruh Asia-Afrika utk menghantjurkan imperialis, kolonialis dan neo-kolonialis, dan bukan utk perang dingin atau menimbulkan pertentangan perbedaan ideologi Demikian Nardi Sutedjo.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38084,"PM III Chaerul Saleh, Sekdjen Front Nasional dan Ketua Umum P B Gasbiindo sendiri Mr Jusuf Wibisono.","PM III Chaerul Saleh, Sekjen Front Nasional dan Ketua Umum PB Gasbiindo sendiri Mr. Jusuf Wibisono.","PM III Chaerul Saleh, Sekjen Front Nasional dan Ketua Umum PB Gasbiindo sendiri Mr. Jusuf Wibisono.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,227,772,gen-1796645641-q5OBN7tgcAtCpyAgJBOB,2026-12-07T12:14:07+00:00,,"Informasi Artikel:
+- Judul Artikel: Sekdjen P.B. Gasblindo: Beras Hancur Dinomor Satukan Kalau Perlu Impor Barang2 Mewah Di Siap
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 12/7/1963
+- Halaman: 2
+
+Teks:
+""PM III Chaerul Saleh, Sekdjen Front Nasional dan Ketua Umum P B Gasbiindo sendiri Mr Jusuf Wibisono.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38149,Maka Sutisna menjadi tidak senang melihat patjarnja jang sudah ternoda dan tidak bergigi itu lagi.,Maka Sutisna menjadi tidak senang melihat pacarnya yang sudah ternoda dan tidak bergigi itu lagi.,Maka Sutisna menjadi tidak senang melihat pacarnya yang sudah ternoda dan tidak bergigi itu lagi.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,202,565,gen-1796645648-FlPytsNNB0KE1WhYVYh8,2026-12-07T12:14:13+00:00,,"Informasi Artikel:
+- Judul Artikel: 11 Tahun Utk Membunuh Patjarnja
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 12/7/1963
+- Halaman: 2
+
+Teks:
+""Maka Sutisna menjadi tidak senang melihat patjarnja jang sudah ternoda dan tidak bergigi itu lagi.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+40121,Menteri Pangau mengatakan bahwa Presiden telah memerintahkan agar dilakukan pertjepatan dalam usaha pembuatan rocket oleh AURI tsb Menteri luar negeri Djepang.,Menteri Pangau mengatakan bahwa Presiden telah memerintahkan agar dilakukan percepatan dalam usaha pembuatan roket oleh AURI tersebut Menteri Luar Negeri Jepang.,Menteri Pangau mengatakan bahwa Presiden telah memerintahkan agar dilakukan percepatan dalam usaha pembuatan roket oleh AURI tersebut Menteri Luar Negeri Jepang.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,209,835,gen-1796645653-3B4y5kVal8fraUbacxCP,2026-12-07T12:14:21+00:00,,"Informasi Artikel:
+- Judul Artikel: Presiden Dan Pangau Bitjarakan Soal Rocket
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 2/18/1965
+- Halaman: 1
+
+Teks:
+""Menteri Pangau mengatakan bahwa Presiden telah memerintahkan agar dilakukan pertjepatan dalam usaha pembuatan rocket oleh AURI tsb Menteri luar negeri Djepang.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+40137,15 dengan menumpang jetstar menudju Pakistan dengan upatjara jang sama seperti pada waktu tiba Menko Dr.Suharto dalam halal-bihalal siang a l. mengharapkan agar kita seluruhnja dapat melahirkan daja kerdja untuk meninggikan nilai djumlah produksi dan bidang pembangunan.,15 dengan menumpang Jetstar menuju Pakistan dengan upacara yang sama seperti pada waktu tiba Menko Dr. Suharto dalam halalbihalal siang a.l. mengharapkan agar kita seluruhnya dapat melahirkan daya kerja untuk meninggikan nilai jumlah produksi dan bidang pembangunan.,15 dengan menumpang Jetstar menuju Pakistan dengan upacara yang sama seperti pada waktu tiba Menko Dr. Suharto dalam halalbihalal siang a.l. mengharapkan agar kita seluruhnya dapat melahirkan daya kerja untuk meninggikan nilai jumlah produksi dan bidang pembangunan.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,253,1791,gen-1796645661-PWkZyy4eRMRjybv7KKzh,2026-12-07T12:14:36+00:00,,"Informasi Artikel:
+- Judul Artikel: Wk. PM I/ Menlu Dr. Subandrio: Kedua Bangsa Indonesia dan Khmer Militant
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 2/18/1965
+- Halaman: 1
+
+Teks:
+""15 dengan menumpang jetstar menudju Pakistan dengan upatjara jang sama seperti pada waktu tiba Menko Dr.Suharto dalam halal-bihalal siang a l. mengharapkan agar kita seluruhnja dapat melahirkan daja kerdja untuk meninggikan nilai djumlah produksi dan bidang pembangunan.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+40145,Presiden Sukarno di Istana Merdeka hari Rabu menerima Menko Perhubungan Rakjat Dr H.Roeslan Abdulgani gurıa mendapatkan laporan mengenai kegiatan indoktrinasi dalam rangka konfrontasi mental terhadap negara boneka Malaysia.,Presiden Sukarno di Istana Merdeka hari Rabu menerima Menko Perhubungan Rakyat Dr. H. Roeslan Abdulgani guna mendapatkan laporan mengenai kegiatan indoktrinasi dalam rangka konfrontasi mental terhadap negara boneka Malaysia.,Presiden Sukarno di Istana Merdeka hari Rabu menerima Menko Perhubungan Rakyat Dr. H. Roeslan Abdulgani guna mendapatkan laporan mengenai kegiatan indoktrinasi dalam rangka konfrontasi mental terhadap negara boneka Malaysia.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,226,593,gen-1796645676-IkNLyDnKc8QaRASQ3aex,2026-12-07T12:14:41+00:00,,"Informasi Artikel:
+- Judul Artikel: Soal Konfrontasi Mental Dibitjarakan
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 2/18/1965
+- Halaman: 1
+
+Teks:
+""Presiden Sukarno di Istana Merdeka hari Rabu menerima Menko Perhubungan Rakjat Dr H.Roeslan Abdulgani gurıa mendapatkan laporan mengenai kegiatan indoktrinasi dalam rangka konfrontasi mental terhadap negara boneka Malaysia.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38235,PTDI dikota Wates itu telah mempunjai mahasiswa sebanjak 474 terdiri sebagian besar dari guru  agama setempat Peningkatan Dwikora Prinsip.,PTDI di kota Wates itu telah mempunyai mahasiswa sebanyak 474 terdiri sebagian besar dari guru agama setempat Peningkatan Dwikora Prinsip.,PTDI di kota Wates itu telah mempunyai mahasiswa sebanyak 474 terdiri sebagian besar dari guru agama setempat Peningkatan Dwikora Prinsip.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,212,405,gen-1796645682-S909tiMgKiW1HTnGeHp9,2026-12-07T12:14:46+00:00,,"Informasi Artikel:
+- Judul Artikel: Manfaat Potensi Ummat Islam Untuk Ganjang Nekolim
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 3/8/1965
+- Halaman: 1
+
+Teks:
+""PTDI dikota Wates itu telah mempunjai mahasiswa sebanjak 474 terdiri sebagian besar dari guru  agama setempat Peningkatan Dwikora Prinsip.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38239,"Disamping itu kita harus memelihara keutuhan persatuan bangsa kita dan menghimpun kekuatan progresif revolusioner berporoskan Nasakom, demikian Kol Katamso.","Di samping itu kita harus memelihara keutuhan persatuan bangsa kita dan menghimpun kekuatan progresif revolusioner berporoskan Nasakom, demikian Kol. Katamso.","Di samping itu kita harus memelihara keutuhan persatuan bangsa kita dan menghimpun kekuatan progresif revolusioner berporoskan Nasakom, demikian Kol. Katamso.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,216,782,gen-1796645687-FaKKTyXiBhrXDz8BNMGI,2026-12-07T12:14:54+00:00,,"Informasi Artikel:
+- Judul Artikel: Manfaat Potensi Ummat Islam Untuk Ganjang Nekolim
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 3/8/1965
+- Halaman: 1
+
+Teks:
+""Disamping itu kita harus memelihara keutuhan persatuan bangsa kita dan menghimpun kekuatan progresif revolusioner berporoskan Nasakom, demikian Kol Katamso.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+40210,"Indonesia banjak memiliki bahan2 mentah jang kurang terpelihara dan kalau mendapat perhatian sepenuhnja, dapat menghasilkan devisa banjak dari luar negeri Demikian Inspektur BPU PN Niaga Letkol Sukamto Sajidiman menerangkan sekembalinja dari kundjungannja ke Djepang dalam rangka menindjau facet2 tehnis dari impor/eksport serta muat bongkar flow of goods dipelabuhan2, Dalam keterangannja kepada Antara"" Sukamto lebih jauh katakan Djepang telah menunjukkan hasratnja jang benar untuk membeli banjak bahan2 industri dari Indonesja jang di Indonesia sendiri belum mendapat perhatian sepenuhnja.","Indonesia banyak memiliki bahan-bahan mentah yang kurang terpelihara dan kalau mendapat perhatian sepenuhnya, dapat menghasilkan devisa banyak dari luar negeri Demikian Inspektur BPU PN Niaga Letkol Sukamto Sajidiman menerangkan sekembalinya dari kunjungannya ke Jepang dalam rangka meninjau faset-faset teknis dari impor/ekspor serta muat bongkar flow of goods di pelabuhan-pelabuhan, Dalam keterangannya kepada Antara"" Sukamto lebih jauh katakan Jepang telah menunjukkan hasratnya yang benar untuk membeli banyak bahan-bahan industri dari Indonesia yang di Indonesia sendiri belum mendapat perhatian sepenuhnya.","""Indonesia banyak memiliki bahan-bahan mentah yang kurang terpelihara dan kalau mendapat perhatian sepenuhnya, dapat menghasilkan devisa banyak dari luar negeri Demikian Inspektur BPU PN Niaga Letkol Sukamto Sajidiman menerangkan sekembalinya dari kunjungannya ke Jepang dalam rangka meninjau faset-faset teknis dari impor/ekspor serta muat bongkar flow of goods di pelabuhan-pelabuhan, Dalam keterangannya kepada Antara"" Sukamto lebih jauh katakan Jepang telah menunjukkan hasratnya yang benar untuk membeli banyak bahan-bahan industri dari Indonesia yang di Indonesia sendiri belum mendapat perhatian sepenuhnya.""",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,311,5279,gen-1796645694-tooLCDqe1mUHvAsFCn8o,2026-12-07T12:15:36+00:00,,"Informasi Artikel:
+- Judul Artikel: Djepang Butuhkan Banjak Bahan2 Industri
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 3/8/1965
+- Halaman: 2
+
+Teks:
+""Indonesia banjak memiliki bahan2 mentah jang kurang terpelihara dan kalau mendapat perhatian sepenuhnja, dapat menghasilkan devisa banjak dari luar negeri Demikian Inspektur BPU PN Niaga Letkol Sukamto Sajidiman menerangkan sekembalinja dari kundjungannja ke Djepang dalam rangka menindjau facet2 tehnis dari impor/eksport serta muat bongkar flow of goods dipelabuhan2, Dalam keterangannja kepada Antara"" Sukamto lebih jauh katakan Djepang telah menunjukkan hasratnja jang benar untuk membeli banjak bahan2 industri dari Indonesja jang di Indonesia sendiri belum mendapat perhatian sepenuhnja.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+40219,"Islam hanja bisa berkembang disuatu negeri jang bebas dan merdeka Kelima, revolusi Indonesia Bertujuan membentuk manusia Indonesia baru, dengan djasmani jang baik dan rohani jg baik.","Islam hanya bisa berkembang di suatu negeri yang bebas dan merdeka Kelima, revolusi Indonesia bertujuan membentuk manusia Indonesia baru, dengan jasmani yang baik dan rohani yang baik.","Islam hanya bisa berkembang di suatu negeri yang bebas dan merdeka Kelima, revolusi Indonesia bertujuan membentuk manusia Indonesia baru, dengan jasmani yang baik dan rohani yang baik.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,209,16394,gen-1796645736-GazkFmlcKVEQCeO2zyzb,2026-12-07T12:18:36+00:00,,"Informasi Artikel:
+- Judul Artikel: Supaja Semua Negara2
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 3/8/1965
+- Halaman: 2
+
+Teks:
+""Islam hanja bisa berkembang disuatu negeri jang bebas dan merdeka Kelima, revolusi Indonesia Bertujuan membentuk manusia Indonesia baru, dengan djasmani jang baik dan rohani jg baik.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+40257,"Bagian Hubungan Masjarakat PN-Angkampura mengumumkan bahwa ruangan VIP-Room dilapangan udara internasional Kemajoran terhitung mulai tanggal 6 Maret 1905, dipergunakan sebagai ruangan chusus bagi kepala negara.","Bagian Hubungan Masyarakat PN-Angkampura mengumumkan bahwa ruangan VIP-Room di lapangan udara internasional Kemayoran terhitung mulai tanggal 6 Maret 1905, dipergunakan sebagai ruangan khusus bagi kepala negara.","Bagian Hubungan Masyarakat PN-Angkampura mengumumkan bahwa ruangan VIP-Room di lapangan udara internasional Kemayoran terhitung mulai tanggal 6 Maret 1905, dipergunakan sebagai ruangan khusus bagi kepala negara.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,225,2270,gen-1796645917-N9gn0vHfjZbMBRyNvKEV,2026-12-07T12:18:58+00:00,,"Informasi Artikel:
+- Judul Artikel: Ruangan VIP Kemajoan Digunakan Untuk Kepala Negara
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 3/8/1965
+- Halaman: 2
+
+Teks:
+""Bagian Hubungan Masjarakat PN-Angkampura mengumumkan bahwa ruangan VIP-Room dilapangan udara internasional Kemajoran terhitung mulai tanggal 6 Maret 1905, dipergunakan sebagai ruangan chusus bagi kepala negara.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+40271,"Perintah Menteri/Pangal tsb dilaksanakan dalam waktu maksimum tiga hari (3 x 24 djam), Kepada Instansi militer/pemerintah dan masjarakat diminta bantuannja untuk meneruskan/memberitahukan perintah ini kepada seluruh anggauta Angkatan Laut jg berada diwilajah/lingkungan kekuasaan masing2.","Perintah Menteri/Pangal tersebut dilaksanakan dalam waktu maksimum tiga hari (3 x 24 jam), kepada instansi militer/pemerintah dan masyarakat diminta bantuannya untuk meneruskan/memberitahukan perintah ini kepada seluruh anggota Angkatan Laut yang berada di wilayah/lingkungan kekuasaan masing-masing.","""Perintah Menteri/Pangal tersebut dilaksanakan dalam waktu maksimum tiga hari (3 x 24 jam), kepada instansi militer/pemerintah dan masyarakat diminta bantuannya untuk meneruskan/memberitahukan perintah ini kepada seluruh anggota Angkatan Laut yang berada di wilayah/lingkungan kekuasaan masing-masing.""",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,264,797,gen-1796645938-ARehd5HxnCA1to57aJ8N,2026-12-07T12:19:05+00:00,,"Informasi Artikel:
+- Judul Artikel: Perintah Presiden Kepada Menteri/Pangal Untuk Kembalikan Ketertiban dan Kewibawaan Dlm Angkatan Laut
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 3/8/1965
+- Halaman: 2
+
+Teks:
+""Perintah Menteri/Pangal tsb dilaksanakan dalam waktu maksimum tiga hari (3 x 24 djam), Kepada Instansi militer/pemerintah dan masjarakat diminta bantuannja untuk meneruskan/memberitahukan perintah ini kepada seluruh anggauta Angkatan Laut jg berada diwilajah/lingkungan kekuasaan masing2.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+40290,"Poster2 anti Inggeris sekonjong2 bermuntjulan di Universitas Malaja hari Sabtu tepat beberapa menit sebelum Duke of Edinburgh sampai ditempa: itu dalam rangka kundjungannja keberbagai fakultas pada universitas tsb AFP kabarkan bahwa aksi poster anti-Inggeris tsb dilantjarkan oleh mahasiswa Universitas Malaja jang suka kepada imperialis Inggeris Salah satu diantara pemimpin mahasiswa pada universitas tsb bersama Zaidon Mohammed, seorang mahasiswa dari djurusan seni rupa sempat di tangkap polisį ketika ia sedang memantjangkan satu poster besar anti-Inggeris dimuka pintu Universitas tsb.","Poster-poster anti-Inggris sekonyong-konyong bermunculan di Universitas Malaya hari Sabtu tepat beberapa menit sebelum Duke of Edinburgh sampai di tempat itu dalam rangka kunjungannya ke berbagai fakultas pada universitas tersebut. AFP kabarkan bahwa aksi poster anti-Inggris tersebut dilancarkan oleh mahasiswa Universitas Malaya yang suka kepada imperialis Inggris. Salah satu di antara pemimpin mahasiswa pada universitas tersebut bersama Zaidon Mohammed, seorang mahasiswa dari jurusan seni rupa sempat ditangkap polisi ketika ia sedang memancangkan satu poster besar anti-Inggris di muka pintu Universitas tersebut.","Poster-poster anti-Inggris sekonyong-konyong bermunculan di Universitas Malaya hari Sabtu tepat beberapa menit sebelum Duke of Edinburgh sampai di tempat itu dalam rangka kunjungannya ke berbagai fakultas pada universitas tersebut. AFP kabarkan bahwa aksi poster anti-Inggris tersebut dilancarkan oleh mahasiswa Universitas Malaya yang suka kepada imperialis Inggris. Salah satu di antara pemimpin mahasiswa pada universitas tersebut bersama Zaidon Mohammed, seorang mahasiswa dari jurusan seni rupa sempat ditangkap polisi ketika ia sedang memancangkan satu poster besar anti-Inggris di muka pintu Universitas tersebut.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,313,3818,gen-1796645945-3QeZK2Jgfj8ATcIuJc8Y,2026-12-07T12:19:37+00:00,,"Informasi Artikel:
+- Judul Artikel: Mahasiswa2 Universitas Malaja Sambut Duke of Edinburgh dengan Poster2 Anti Inggeris
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 3/8/1965
+- Halaman: 2
+
+Teks:
+""Poster2 anti Inggeris sekonjong2 bermuntjulan di Universitas Malaja hari Sabtu tepat beberapa menit sebelum Duke of Edinburgh sampai ditempa: itu dalam rangka kundjungannja keberbagai fakultas pada universitas tsb AFP kabarkan bahwa aksi poster anti-Inggeris tsb dilantjarkan oleh mahasiswa Universitas Malaja jang suka kepada imperialis Inggeris Salah satu diantara pemimpin mahasiswa pada universitas tsb bersama Zaidon Mohammed, seorang mahasiswa dari djurusan seni rupa sempat di tangkap polisį ketika ia sedang memantjangkan satu poster besar anti-Inggeris dimuka pintu Universitas tsb.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38299,"Missi Dwikora pimpinan WPMI-Menlu Dr. Subandrio ke Djepang, hari Kamis kemarin telah mulai melakukan kegiatannja dengan mengadakan breifing kepada anggota Kedubes RI di Djepang dan mengadakan pertemuan pertama dengan Menlu Djepang Etsaburo Shiina.","Misi Dwikora pimpinan WPMI-Menlu Dr. Subandrio ke Jepang, hari Kamis kemarin telah mulai melakukan kegiatannya dengan mengadakan briefing kepada anggota Kedubes RI di Jepang dan mengadakan pertemuan pertama dengan Menlu Jepang Etsaburo Shiina.","Misi Dwikora pimpinan WPMI-Menlu Dr. Subandrio ke Jepang, hari Kamis kemarin telah mulai melakukan kegiatannya dengan mengadakan briefing kepada anggota Kedubes RI di Jepang dan mengadakan pertemuan pertama dengan Menlu Jepang Etsaburo Shiina.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,244,2342,gen-1796645977-FFCfo5oTFQzVoyOHLsKG,2026-12-07T12:19:56+00:00,,"Informasi Artikel:
+- Judul Artikel: Dr. Subandrio adakan pertemuan pertama dengan Menlu Shiina
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Missi Dwikora pimpinan WPMI-Menlu Dr. Subandrio ke Djepang, hari Kamis kemarin telah mulai melakukan kegiatannja dengan mengadakan breifing kepada anggota Kedubes RI di Djepang dan mengadakan pertemuan pertama dengan Menlu Djepang Etsaburo Shiina.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38302,"Briefing tsb jang diselenggarakan oleh Dubes Brigdjen Harsono Reksoatmodjo berlangsung dihotel ""Okura"" dimana anggota rmbongan bermalam Dalam briefing itu WPM I-Menlu Dr.Subandrio telah menguraikan perkembangan ditanah air dan revolusi Indonesia jang sangat diperlukan bagi para petugas diluar negeri.","Briefing tersebut yang diselenggarakan oleh Dubes Brigjen Harsono Reksoatmodjo berlangsung di hotel ""Okura"" di mana anggota rombongan bermalam. Dalam briefing itu WPM I-Menlu Dr. Subandrio telah menguraikan perkembangan di tanah air dan revolusi Indonesia yang sangat diperlukan bagi para petugas di luar negeri.","Briefing tersebut yang diselenggarakan oleh Dubes Brigjen Harsono Reksoatmodjo berlangsung di hotel ""Okura"" di mana anggota rombongan bermalam. Dalam briefing itu WPM I-Menlu Dr. Subandrio telah menguraikan perkembangan di tanah air dan revolusi Indonesia yang sangat diperlukan bagi para petugas di luar negeri.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,250,1820,gen-1796645996-NkGyTe6BKwXEtneVz1f2,2026-12-07T12:20:08+00:00,,"Informasi Artikel:
+- Judul Artikel: Dr. Subandrio adakan pertemuan pertama dengan Menlu Shiina
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Briefing tsb jang diselenggarakan oleh Dubes Brigdjen Harsono Reksoatmodjo berlangsung dihotel ""Okura"" dimana anggota rmbongan bermalam Dalam briefing itu WPM I-Menlu Dr.Subandrio telah menguraikan perkembangan ditanah air dan revolusi Indonesia jang sangat diperlukan bagi para petugas diluar negeri.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38316,"Missi Dwikora pimpinan WPMI-Menlu Dr.Subandrio ke Djepang, hari Kamis kemarin telah mulai melakukan kegiatannja dengan mengadakan breifing kepada anggota Kedubes RI di Djepang dan mengadakan pertemuan pertama dengan Menlu Djepang Etsaburo Shiina.","Misi Dwikora pimpinan WPMI-Menlu Dr. Subandrio ke Jepang, hari Kamis kemarin telah mulai melakukan kegiatannya dengan mengadakan briefing kepada anggota Kedubes RI di Jepang dan mengadakan pertemuan pertama dengan Menlu Jepang Etsaburo Shiina.","Misi Dwikora pimpinan WPMI-Menlu Dr. Subandrio ke Jepang, hari Kamis kemarin telah mulai melakukan kegiatannya dengan mengadakan briefing kepada anggota Kedubes RI di Jepang dan mengadakan pertemuan pertama dengan Menlu Jepang Etsaburo Shiina.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,244,1490,gen-1796646008-zl7SPbi4wfu3CEGrl8Ij,2026-12-07T12:20:21+00:00,,"Informasi Artikel:
+- Judul Artikel: Dr. Subandrio adakan pertemuan pertama dengan Menlu Shiina
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Missi Dwikora pimpinan WPMI-Menlu Dr.Subandrio ke Djepang, hari Kamis kemarin telah mulai melakukan kegiatannja dengan mengadakan breifing kepada anggota Kedubes RI di Djepang dan mengadakan pertemuan pertama dengan Menlu Djepang Etsaburo Shiina.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38320,"Briefing tsb jang diselenggarakan oleh Dubes Brigdjen Harsono Reksoatmodjo berlangsung dihotel ""Okura"" dimana anggota rmbongan bermalam Dalam briefing itu WPM I-Menlu Dr. Subandrio telah menguraikan perkembangan ditanah air dan revolusi Indonesia jang sangat diperlukan bagi para petugas diluar negeri.","Briefing tersebut yang diselenggarakan oleh Dubes Brigjen Harsono Reksoatmodjo berlangsung di hotel ""Okura"" di mana anggota rombongan bermalam. Dalam briefing itu WPM I-Menlu Dr. Subandrio telah menguraikan perkembangan di tanah air dan revolusi Indonesia yang sangat diperlukan bagi para petugas di luar negeri.","Briefing tersebut yang diselenggarakan oleh Dubes Brigjen Harsono Reksoatmodjo berlangsung di hotel ""Okura"" di mana anggota rombongan bermalam. Dalam briefing itu WPM I-Menlu Dr. Subandrio telah menguraikan perkembangan di tanah air dan revolusi Indonesia yang sangat diperlukan bagi para petugas di luar negeri.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,250,1458,gen-1796646021-pPaJ1dVTm08SbkZnrddd,2026-12-07T12:20:32+00:00,,"Informasi Artikel:
+- Judul Artikel: Dr. Subandrio adakan pertemuan pertama dengan Menlu Shiina
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Briefing tsb jang diselenggarakan oleh Dubes Brigdjen Harsono Reksoatmodjo berlangsung dihotel ""Okura"" dimana anggota rmbongan bermalam Dalam briefing itu WPM I-Menlu Dr. Subandrio telah menguraikan perkembangan ditanah air dan revolusi Indonesia jang sangat diperlukan bagi para petugas diluar negeri.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38326,"Perundingan pertama tsb jang diselenggarakan digedung Kementerian Luar Negeri Djepang itu berlangsung selama 3/4 djam, dimana pihak Djepang diwakili selain oleh Menlu Shiina, djuga oleh wakil Menlu Oda dan Dubes Djepang untuk Indonesia S. Saito, sedang dipihak Indonesia turut hadir Menteri2 Sudjarwo, Hamzah Atmodipuro dan Srimuljono Herlambang serta Pembantu II Menlu Djubir Ganis Harsono dan Achmad Ponsen.","Perundingan pertama tersebut yang diselenggarakan di gedung Kementerian Luar Negeri Jepang itu berlangsung selama 3/4 jam, di mana pihak Jepang diwakili selain oleh Menlu Shiina, juga oleh wakil Menlu Oda dan Dubes Jepang untuk Indonesia S. Saito, sedang di pihak Indonesia turut hadir Menteri-menteri Sudjarwo, Hamzah Atmodipuro dan Srimuljono Herlambang serta Pembantu II Menlu Jubir Ganis Harsono dan Achmad Ponsen.","Perundingan pertama tersebut yang diselenggarakan di gedung Kementerian Luar Negeri Jepang itu berlangsung selama 3/4 jam, di mana pihak Jepang diwakili selain oleh Menlu Shiina, juga oleh wakil Menlu Oda dan Dubes Jepang untuk Indonesia S. Saito, sedang di pihak Indonesia turut hadir Menteri-menteri Sudjarwo, Hamzah Atmodipuro dan Srimuljono Herlambang serta Pembantu II Menlu Jubir Ganis Harsono dan Achmad Ponsen.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,291,7407,gen-1796646032-M4kw7F0lm6oO4sK5QDXG,2026-12-07T12:21:23+00:00,,"Informasi Artikel:
+- Judul Artikel: Dr. Subandrio adakan pertemuan pertama dengan Menlu Shiina
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Perundingan pertama tsb jang diselenggarakan digedung Kementerian Luar Negeri Djepang itu berlangsung selama 3/4 djam, dimana pihak Djepang diwakili selain oleh Menlu Shiina, djuga oleh wakil Menlu Oda dan Dubes Djepang untuk Indonesia S. Saito, sedang dipihak Indonesia turut hadir Menteri2 Sudjarwo, Hamzah Atmodipuro dan Srimuljono Herlambang serta Pembantu II Menlu Djubir Ganis Harsono dan Achmad Ponsen.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38331,"Didjelaskan oleh Brigdje mir Machmud ketika memberi rangka pengganjangan projek nekolim ,,Malaysia"" untuk daerah Kalimantan telah dibentuk Komando Mandela II, sedang untuk daerah Kalimantan Selatan sendiri sedang dipersiapkan Komando Daerah Pertahanan (Kodahan), jang didalamja seluruh AB dan instansi pertahanan seluruhnja termasuk Hansip dsbnja akan diletakkan dalam satu komando tunggal, sehingga dengan demikian benar2 tertjapainja persatuan dan kesatuan jang kokoh kuat.","Dijelaskan oleh Brigjen mir Machmud ketika memberi rangka pengganyangan proyek nekolim ""Malaysia"" untuk daerah Kalimantan telah dibentuk Komando Mandela II, sedang untuk daerah Kalimantan Selatan sendiri sedang dipersiapkan Komando Daerah Pertahanan (Kodahan), yang di dalamnya seluruh AB dan instansi pertahanan seluruhnya termasuk Hansip dsb. akan diletakkan dalam satu komando tunggal, sehingga dengan demikian benar-benar tercapainya persatuan dan kesatuan yang kokoh kuat.","Dijelaskan oleh Brigjen mir Machmud ketika memberi rangka pengganyangan proyek nekolim ""Malaysia"" untuk daerah Kalimantan telah dibentuk Komando Mandela II, sedang untuk daerah Kalimantan Selatan sendiri sedang dipersiapkan Komando Daerah Pertahanan (Kodahan), yang di dalamnya seluruh AB dan instansi pertahanan seluruhnya termasuk Hansip dsb. akan diletakkan dalam satu komando tunggal, sehingga dengan demikian benar-benar tercapainya persatuan dan kesatuan yang kokoh kuat.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,282,14085,gen-1796646084-UnYkkj5hzkITM9NXQ2dK,2026-12-07T12:23:07+00:00,,"Informasi Artikel:
+- Judul Artikel: Komando Daerah Pertahanan Kalsel Adakan Latihan Besar²an
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Didjelaskan oleh Brigdje mir Machmud ketika memberi rangka pengganjangan projek nekolim ,,Malaysia"" untuk daerah Kalimantan telah dibentuk Komando Mandela II, sedang untuk daerah Kalimantan Selatan sendiri sedang dipersiapkan Komando Daerah Pertahanan (Kodahan), jang didalamja seluruh AB dan instansi pertahanan seluruhnja termasuk Hansip dsbnja akan diletakkan dalam satu komando tunggal, sehingga dengan demikian benar2 tertjapainja persatuan dan kesatuan jang kokoh kuat.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38345,Djuga kita harus mendje'makan azas atau prinsip kita kedalam suatu machtsvorming jang maha-kuasa.,Juga kita harus menjelmakan asas atau prinsip kita ke dalam suatu machtsvorming yang mahakuasa.,Juga kita harus menjelmakan asas atau prinsip kita ke dalam suatu machtsvorming yang mahakuasa.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,212,1655,gen-1796646191-36vLG3RYmw8YfHAKqKDT,2026-12-07T12:23:24+00:00,,"Informasi Artikel:
+- Judul Artikel: Maklumat dari Bung Karno Kepada Kaum Marhaen Indonesia (116)
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Djuga kita harus mendje'makan azas atau prinsip kita kedalam suatu machtsvorming jang maha-kuasa.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38346,"Djuga kita haruslah insjaf seinsjaf-insjafnja, bahwa imperialisma tak dapat dialahkan dengan azas atau prinsip sahadja, melainkan dengan machtsvorming jang terpikul oleh azas atau prinsip atau idee itu! Kini orang banjak jang memanggil saja kembali ke ""practische politiek"".","Juga kita haruslah insaf seinsaf-insafnya, bahwa imperialisme tak dapat dialahkan dengan asas atau prinsip sahaja, melainkan dengan machtsvorming yang terpikul oleh asas atau prinsip atau ide itu! Kini orang banyak yang memanggil saya kembali ke ""practische politiek"".","Juga kita haruslah insaf seinsaf-insafnya, bahwa imperialisme tak dapat dialahkan dengan asas atau prinsip sahaja, melainkan dengan machtsvorming yang terpikul oleh asas atau prinsip atau ide itu! Kini orang banyak yang memanggil saya kembali ke ""practische politiek"".",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,254,2537,gen-1796646204-KYc2AOj5AQO7g8FwpgGo,2026-12-07T12:23:45+00:00,,"Informasi Artikel:
+- Judul Artikel: Maklumat dari Bung Karno Kepada Kaum Marhaen Indonesia (116)
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Djuga kita haruslah insjaf seinsjaf-insjafnja, bahwa imperialisma tak dapat dialahkan dengan azas atau prinsip sahadja, melainkan dengan machtsvorming jang terpikul oleh azas atau prinsip atau idee itu! Kini orang banjak jang memanggil saja kembali ke ""practische politiek"".""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38348,"Ja, sebenarnja hari keluar saja dari pendjara Sukamiskin saja sudah kembali kepractische politiek jakni mulai mengusahakan persatuan Marhaen.","Ya, sebenarnya hari keluar saya dari penjara Sukamiskin saya sudah kembali ke practische politiek yakni mulai mengusahakan persatuan Marhaen.","Ya, sebenarnya hari keluar saya dari penjara Sukamiskin saya sudah kembali ke practische politiek yakni mulai mengusahakan persatuan Marhaen.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,221,1948,gen-1796646226-fM1xlqnjYOBgfqNvtQJg,2026-12-07T12:24:01+00:00,,"Informasi Artikel:
+- Judul Artikel: Maklumat dari Bung Karno Kepada Kaum Marhaen Indonesia (116)
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Ja, sebenarnja hari keluar saja dari pendjara Sukamiskin saja sudah kembali kepractische politiek jakni mulai mengusahakan persatuan Marhaen.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38369,Djadi tinggallah pemimpin itu ialah untuk rakjat tidak sebaliknja dari rakjat untuk pemimpin Sebab kalau demikian tentunja tidak bisa meningkat BUDI S S: Terima kasih pak Ali.,Jadi tinggallah pemimpin itu ialah untuk rakyat tidak sebaliknya dari rakyat untuk pemimpin Sebab kalau demikian tentunya tidak bisa meningkat BUDI S S: Terima kasih Pak Ali.,Jadi tinggallah pemimpin itu ialah untuk rakyat tidak sebaliknya dari rakyat untuk pemimpin Sebab kalau demikian tentunya tidak bisa meningkat BUDI S S: Terima kasih Pak Ali.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,215,1057,gen-1796646241-kOJDbkAGdpFB25PBbqCA,2026-12-07T12:24:10+00:00,,"Informasi Artikel:
+- Judul Artikel: Interview- (sambungan dari hal 1)
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Djadi tinggallah pemimpin itu ialah untuk rakjat tidak sebaliknja dari rakjat untuk pemimpin Sebab kalau demikian tentunja tidak bisa meningkat BUDI S S: Terima kasih pak Ali.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38370,Dan bagaimana pak Subchan? SUBCHAN: Salah satu tjiri lain jakni memang pada hari kebangkitan Nasional itu ditjapai suatu ramus baru jang ternjata pada achirnja merupakan suatu modal jang sangat berguna sekali untuk melandjutkan perdjoangan kemerdekaan dan perdjoangan nasional Djadi rumus2 baru jang dapat dihimpun oleh Budi Utama itulah jang saja rasa kemudian di pakai atau dilandjutkan) dan disempurnakan oleh gerakan2 selandjutnja untuk dipakai sebagai alas pemikiran untuk menampung pemikiran2 masjarakat jang luas dan menggerakkan aksi2 dari pada masjarakat jang luas BUDI S S: Terima kasih.,Dan bagaimana pak Subchan? SUBCHAN: Salah satu ciri lain yakni memang pada hari kebangkitan Nasional itu dicapai suatu ramus baru yang ternyata pada akhirnya merupakan suatu modal yang sangat berguna sekali untuk melanjutkan perjuangan kemerdekaan dan perjuangan nasional Jadi rumus-rumus baru yang dapat dihimpun oleh Budi Utama itulah yang saya rasa kemudian dipakai atau dilanjutkan) dan disempurnakan oleh gerakan-gerakan selanjutnya untuk dipakai sebagai alas pemikiran untuk menampung pemikiran-pemikiran masyarakat yang luas dan menggerakkan aksi-aksi daripada masyarakat yang luas BUDI S S: Terima kasih.,"""Dan bagaimana pak Subchan? SUBCHAN: Salah satu ciri lain yakni memang pada hari kebangkitan Nasional itu dicapai suatu ramus baru yang ternyata pada akhirnya merupakan suatu modal yang sangat berguna sekali untuk melanjutkan perjuangan kemerdekaan dan perjuangan nasional Jadi rumus-rumus baru yang dapat dihimpun oleh Budi Utama itulah yang saya rasa kemudian dipakai atau dilanjutkan) dan disempurnakan oleh gerakan-gerakan selanjutnya untuk dipakai sebagai alas pemikiran untuk menampung pemikiran-pemikiran masyarakat yang luas dan menggerakkan aksi-aksi daripada masyarakat yang luas BUDI S S: Terima kasih.""",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,315,4553,gen-1796646250-nPUjQjkOjoLvr0eJ3jWl,2026-12-07T12:24:46+00:00,,"Informasi Artikel:
+- Judul Artikel: Interview- (sambungan dari hal 1)
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Dan bagaimana pak Subchan? SUBCHAN: Salah satu tjiri lain jakni memang pada hari kebangkitan Nasional itu ditjapai suatu ramus baru jang ternjata pada achirnja merupakan suatu modal jang sangat berguna sekali untuk melandjutkan perdjoangan kemerdekaan dan perdjoangan nasional Djadi rumus2 baru jang dapat dihimpun oleh Budi Utama itulah jang saja rasa kemudian di pakai atau dilandjutkan) dan disempurnakan oleh gerakan2 selandjutnja untuk dipakai sebagai alas pemikiran untuk menampung pemikiran2 masjarakat jang luas dan menggerakkan aksi2 dari pada masjarakat jang luas BUDI S S: Terima kasih.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38371,Bagaimana pendapat pak Aidit dalam hal ini? AIDIT: Saja kira memang satu hal jang menarik bahwa gerakan Nasional dinegeri kita tjepat berintegrasi dengan masjarakat.,Bagaimana pendapat Pak Aidit dalam hal ini? AIDIT: Saya kira memang satu hal yang menarik bahwa gerakan nasional di negeri kita cepat berintegrasi dengan masyarakat.,"""Bagaimana pendapat Pak Aidit dalam hal ini? AIDIT: Saya kira memang satu hal yang menarik bahwa gerakan nasional di negeri kita cepat berintegrasi dengan masyarakat.""",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,213,776,gen-1796646287-jW0crXwo0ZoDEmbYHGZ0,2026-12-07T12:24:54+00:00,,"Informasi Artikel:
+- Judul Artikel: Interview- (sambungan dari hal 1)
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Bagaimana pendapat pak Aidit dalam hal ini? AIDIT: Saja kira memang satu hal jang menarik bahwa gerakan Nasional dinegeri kita tjepat berintegrasi dengan masjarakat.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38373,Kemudian dengan berdirinja PH gerakan massa jang luas sekali dengan Nasionalis gerakan ja Juas sekali.,Kemudian dengan berdirinya PH gerakan massa yang luas sekali dengan Nasionalis gerakan ya luas sekali.,Kemudian dengan berdirinya PH gerakan massa yang luas sekali dengan Nasionalis gerakan ya luas sekali.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,196,6844,gen-1796646294-BfSEP0HEc2NoSlGUIr8z,2026-12-07T12:25:50+00:00,,"Informasi Artikel:
+- Judul Artikel: Interview- (sambungan dari hal 1)
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 5/22/1965
+- Halaman: 2
+
+Teks:
+""Kemudian dengan berdirinja PH gerakan massa jang luas sekali dengan Nasionalis gerakan ja Juas sekali.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39934,"Pada waktu tanah diserahkan kepada paberik gula, pemiliki tanah berhak menerima uang persekot dan djumlah persekot itu tidak boleh melebihi 60% dari perkiraan harga gula jang mendjadi bagian pemiliknja nanti dan dibajarkan tiap kali 1/3 dari djumlah persekot tersebut jakni: Pertama pada waktu penjerahan tanah; kedua pada waktu kaum tani memerlukannja; ketiga setelah tebu habis ditebang.","Pada waktu tanah diserahkan kepada pabrik gula, pemilik tanah berhak menerima uang persekot dan jumlah persekot itu tidak boleh melebihi 60% dari perkiraan harga gula yang menjadi bagian pemiliknya nanti dan dibayarkan tiap kali 1/3 dari jumlah persekot tersebut yakni: Pertama pada waktu penyerahan tanah; kedua pada waktu kaum tani memerlukannya; ketiga setelah tebu habis ditebang.","Pada waktu tanah diserahkan kepada pabrik gula, pemilik tanah berhak menerima uang persekot dan jumlah persekot itu tidak boleh melebihi 60% dari perkiraan harga gula yang menjadi bagian pemiliknya nanti dan dibayarkan tiap kali 1/3 dari jumlah persekot tersebut yakni: Pertama pada waktu penyerahan tanah; kedua pada waktu kaum tani memerlukannya; ketiga setelah tebu habis ditebang.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,272,861,gen-1796646351-BRvDCoYGjc3p0mhJ9eKm,2026-12-07T12:25:58+00:00,,"Informasi Artikel:
+- Judul Artikel: Isi Keputusan Menteri Pilot Projek Redjoagung
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 7/28/1963
+- Halaman: 1
+
+Teks:
+""Pada waktu tanah diserahkan kepada paberik gula, pemiliki tanah berhak menerima uang persekot dan djumlah persekot itu tidak boleh melebihi 60% dari perkiraan harga gula jang mendjadi bagian pemiliknja nanti dan dibajarkan tiap kali 1/3 dari djumlah persekot tersebut jakni: Pertama pada waktu penjerahan tanah; kedua pada waktu kaum tani memerlukannja; ketiga setelah tebu habis ditebang.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39945,Memang sukar mengadakan politik di Syria dan Timur Tengah umumnja.,Memang sukar mengadakan politik di Syria dan Timur Tengah umumnya.,Memang sukar mengadakan politik di Syria dan Timur Tengah umumnya.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,197,425,gen-1796646359-sW9b6PZInW9kgvdTOXRr,2026-12-07T12:26:04+00:00,,"Informasi Artikel:
+- Judul Artikel: Syria Gabung Pisah&Federasi dalam UAR tjatatan Aminuddin Aziz
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 7/28/1963
+- Halaman: 1
+
+Teks:
+""Memang sukar mengadakan politik di Syria dan Timur Tengah umumnja.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39962,Bagi Ritar dan Partai Baas adanja sistim kopartaian jg sehat akan menjamin terlaksananja demokrat jg sehat Tanpa parta politik: akan sukarlah tertjapai Mlm demokrasi jang mendjadi tjita rakjat.,Bagi Ritar dan Partai Baas adanya sistem kepartaian yang sehat akan menjamin terlaksananya demokrat yang sehat. Tanpa partai politik: akan sukarlah tercapai dalam demokrasi yang menjadi cita rakyat.,Bagi Ritar dan Partai Baas adanya sistem kepartaian yang sehat akan menjamin terlaksananya demokrat yang sehat. Tanpa partai politik: akan sukarlah tercapai dalam demokrasi yang menjadi cita rakyat.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,236,22488,gen-1796646364-PLBzd0VlvB8seFuyuwXQ,2026-12-07T12:28:32+00:00,,"Informasi Artikel:
+- Judul Artikel: Syria Gabung Pisah&Federasi dalam UAR tjatatan Aminuddin Aziz
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 7/28/1963
+- Halaman: 1
+
+Teks:
+""Bagi Ritar dan Partai Baas adanja sistim kopartaian jg sehat akan menjamin terlaksananja demokrat jg sehat Tanpa parta politik: akan sukarlah tertjapai Mlm demokrasi jang mendjadi tjita rakjat.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39981,Lambat laun sendjata itu merupakan lambang kesatriaan suku Melaju dan suku2 Indonesia lainnja.,Lambat laun senjata itu merupakan lambang kesatriaan suku Melayu dan suku-suku Indonesia lainnya.,Lambat laun senjata itu merupakan lambang kesatriaan suku Melayu dan suku-suku Indonesia lainnya.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,199,524,gen-1796646513-GKsEROJ60tNznDKHTyGC,2026-12-07T12:28:39+00:00,,"Informasi Artikel:
+- Judul Artikel: Pertalian Kebudajaan Muangthai-Indonesia
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 7/28/1963
+- Halaman: 1
+
+Teks:
+""Lambat laun sendjata itu merupakan lambang kesatriaan suku Melaju dan suku2 Indonesia lainnja.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38397,Indonesia jang sedang revolusi sebaliknja terus melawan pers nekolim dan antek2nja jang hendak menggagalkan revolusi kita.,Indonesia yang sedang revolusi sebaliknya terus melawan pers nekolim dan antek-anteknya yang hendak menggagalkan revolusi kita.,Indonesia yang sedang revolusi sebaliknya terus melawan pers nekolim dan antek-anteknya yang hendak menggagalkan revolusi kita.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,213,721,gen-1796646519-AWSkis7qfgR3nNUAe5Qe,2026-12-07T12:28:46+00:00,,"Informasi Artikel:
+- Judul Artikel: Penegasai Menko Roeslan Abdugao: Di Indonesia Tidak Ada Sensor Pers
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 8/28/1965
+- Halaman: 1
+
+Teks:
+""Indonesia jang sedang revolusi sebaliknja terus melawan pers nekolim dan antek2nja jang hendak menggagalkan revolusi kita.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38438,"Kapal perang terbesar Nekolim Inggeris, kapal induk ‘Eagle’ hari rabu telah bertolak menudju ke Singapura, pangkalan terbesar Inggeris di Asia Tenggara dengan membawa satu skwadron pesawat2 pembom “Bomber” dan pesawat2 tangki (pengisi bahan bakar : demikian diumumkan dengan resmi di London hari itu menurut berita TASS London.","Kapal perang terbesar Nekolim Inggris, kapal induk ‘Eagle’ hari Rabu telah bertolak menuju ke Singapura, pangkalan terbesar Inggris di Asia Tenggara dengan membawa satu skuadron pesawat-pesawat pembom “Bomber” dan pesawat-pesawat tangki (pengisi bahan bakar : demikian diumumkan dengan resmi di London hari itu menurut berita TASS London.","Kapal perang terbesar Nekolim Inggris, kapal induk ‘Eagle’ hari Rabu telah bertolak menuju ke Singapura, pangkalan terbesar Inggris di Asia Tenggara dengan membawa satu skuadron pesawat-pesawat pembom “Bomber” dan pesawat-pesawat tangki (pengisi bahan bakar : demikian diumumkan dengan resmi di London hari itu menurut berita TASS London.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,260,2626,gen-1796646526-zH5rVpjIZTvfUXZticff,2026-12-07T12:29:09+00:00,,"Informasi Artikel:
+- Judul Artikel: Inggeris Kirim Kapal Terbesarnja Induk “Eagle” ke Singapura
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 8/28/1965
+- Halaman: 1
+
+Teks:
+""Kapal perang terbesar Nekolim Inggeris, kapal induk ‘Eagle’ hari rabu telah bertolak menudju ke Singapura, pangkalan terbesar Inggeris di Asia Tenggara dengan membawa satu skwadron pesawat2 pembom “Bomber” dan pesawat2 tangki (pengisi bahan bakar : demikian diumumkan dengan resmi di London hari itu menurut berita TASS London.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38055,Beralih Keperdagangan Pangan Diantara pedagang tsb lebih banjak mendalihkan perdagangannja dengan berspekulasi bahan pangan.,Beralih ke perdagangan pangan di antara pedagang tersebut lebih banyak mendalihkan perdagangannya dengan berspekulasi bahan pangan.,Beralih ke perdagangan pangan di antara pedagang tersebut lebih banyak mendalihkan perdagangannya dengan berspekulasi bahan pangan.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,219,6983,gen-1796646550-jTad2eSy4o0Dw2brAJwp,2026-12-07T12:30:03+00:00,,"Informasi Artikel:
+- Judul Artikel: BAGAIMANA PEROBAHAN  26 MEI?  Para Pengusaha Berspekulasi
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 9/15/1963
+- Halaman: 1
+
+Teks:
+""Beralih Keperdagangan Pangan Diantara pedagang tsb lebih banjak mendalihkan perdagangannja dengan berspekulasi bahan pangan.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+40034,"Dan film ini dibuat berdasarkan karya tjerita/skenario Drs.Asrul Sani, seorang tjendekiawan Sasra jg belakangan ini bergiat dibidang perfilman baik sebagai penulis tjerita skenario, sutradara dan bahkan mendjadi produsernja dlm pembuatan film Tititan Serambut Dibelas Tudjuh produksi PT Murni Film Djakarta.","Dan film ini dibuat berdasarkan karya cerita/skenario Drs. Asrul Sani, seorang cendekiawan sastra yang belakangan ini bergiat di bidang perfilman baik sebagai penulis cerita skenario, sutradara dan bahkan menjadi produsernya dalam pembuatan film Tititan Serambut Dibelas Tujuh produksi PT Murni Film Djakarta.","Dan film ini dibuat berdasarkan karya cerita/skenario Drs. Asrul Sani, seorang cendekiawan sastra yang belakangan ini bergiat di bidang perfilman baik sebagai penulis cerita skenario, sutradara dan bahkan menjadi produsernya dalam pembuatan film Tititan Serambut Dibelas Tujuh produksi PT Murni Film Djakarta.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,304,14738,gen-1796646604-pAHggL4TCYtmXq8fNJmJ,2026-12-07T12:31:56+00:00,,"Informasi Artikel:
+- Judul Artikel: Film, Balada Kota Besar. Karya Tjerita/Skenario Asrul Sani Makanan/Konsumsi Untuk Orang2 Jang Biasa dengan Film2 Berat *Sukses Untuk Piet, Tatiek, RIma & Wahju Sihombing Oleh: Chaidir Rahman
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 9/15/1963
+- Halaman: 2
+
+Teks:
+""Dan film ini dibuat berdasarkan karya tjerita/skenario Drs.Asrul Sani, seorang tjendekiawan Sasra jg belakangan ini bergiat dibidang perfilman baik sebagai penulis tjerita skenario, sutradara dan bahkan mendjadi produsernja dlm pembuatan film Tititan Serambut Dibelas Tudjuh produksi PT Murni Film Djakarta.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+40042,Ia melaporkan dgn gambar suatu keadaan daripada mengemukakan dialog jang berisi jang daripadanja kita mendapat keterangan setjara ulmiah tentang apa jang dilaporkan.,Ia melaporkan dengan gambar suatu keadaan daripada mengemukakan dialog yang berisi yang daripadanya kita mendapat keterangan secara ilmiah tentang apa yang dilaporkan.,Ia melaporkan dengan gambar suatu keadaan daripada mengemukakan dialog yang berisi yang daripadanya kita mendapat keterangan secara ilmiah tentang apa yang dilaporkan.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,259,658,gen-1796646717-VmhIt6VPTiISa6UAl2Ai,2026-12-07T12:32:05+00:00,,"Informasi Artikel:
+- Judul Artikel: Film, Balada Kota Besar. Karya Tjerita/Skenario Asrul Sani Makanan/Konsumsi Untuk Orang2 Jang Biasa dengan Film2 Berat *Sukses Untuk Piet, Tatiek, RIma & Wahju Sihombing Oleh: Chaidir Rahman
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 9/15/1963
+- Halaman: 2
+
+Teks:
+""Ia melaporkan dgn gambar suatu keadaan daripada mengemukakan dialog jang berisi jang daripadanja kita mendapat keterangan setjara ulmiah tentang apa jang dilaporkan.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+40043,Kita bangsa Indonesia mempunjai perbendaharaan tjerita2 kuno jang pada umumnja merupakan ramuan daripada unsur sosial religius dgn sifatnja jg bertjorak adat dan tajuk.,Kita bangsa Indonesia mempunyai perbendaharaan cerita-cerita kuno yang pada umumnya merupakan ramuan daripada unsur sosial religius dengan sifatnya yang bercorak adat dan tajuk.,Kita bangsa Indonesia mempunyai perbendaharaan cerita-cerita kuno yang pada umumnya merupakan ramuan daripada unsur sosial religius dengan sifatnya yang bercorak adat dan tajuk.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,238,1125,gen-1796646725-qXnrDnCbmxHOgHfpfi63,2026-12-07T12:32:16+00:00,,"Informasi Artikel:
+- Judul Artikel: Tjerita2 Klasik Indonesia Tjerita Kuno Jang Punja Tjahaja Tak Kundjung Padam (Oleh Soedomo)
+- Koran: Duta Masjarakat
+- Tanggal Publikasi: 9/15/1963
+- Halaman: 2
+
+Teks:
+""Kita bangsa Indonesia mempunjai perbendaharaan tjerita2 kuno jang pada umumnja merupakan ramuan daripada unsur sosial religius dgn sifatnja jg bertjorak adat dan tajuk.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38927,"Pasangan Australia mula2 djelek mainnja, dan baru sesudah standnja 8-8 maka mereka mulai menang.","Pasangan Australia mula-mula jelek mainnya, dan baru sesudah standnya 8-8 maka mereka mulai menang.","Pasangan Australia mula-mula jelek mainnya, dan baru sesudah standnya 8-8 maka mereka mulai menang.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,207,642,gen-1796646737-mENLksNPGwbDRGwMxNnV,2026-12-07T12:32:23+00:00,,"Informasi Artikel:
+- Judul Artikel: Njonja Australia kalahkan Nona Indonesia 3 - 0 pada hari pertama
+- Koran: Duta Pantjasila
+- Tanggal Publikasi: 7/1/1959
+- Halaman: 3
+
+Teks:
+""Pasangan Australia mula2 djelek mainnja, dan baru sesudah standnja 8-8 maka mereka mulai menang.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38938,"Djuga Mamat kemudian diangkut kerumah sakit itu, Keadaan luka2nja tidak begitu mengerikan seperti Sulaeman SEORANG ANAK PEGAWAI UNIV. PADJADJA RAN MENINGGAL DALAM TEMPAT SAMPAH JANG TERBAKAR Seorang anak umur 2 tahun. anak pegawai Kantor Universitas Padjadjaran didjalan Tjibeunjing S, tiwas pula karena terdjerumus kedalam tempat sampah jang sedang terbakar.","Juga Mamat kemudian diangkut ke rumah sakit itu, Keadaan luka-lukanya tidak begitu mengerikan seperti Sulaeman SEORANG ANAK PEGAWAI UNIV. PADJADJARAN MENINGGAL DALAM TEMPAT SAMPAH YANG TERBAKAR Seorang anak umur 2 tahun. anak pegawai Kantor Universitas Padjadjaran di jalan Tjibeunjing S, tewas pula karena terjerumus ke dalam tempat sampah yang sedang terbakar.","Juga Mamat kemudian diangkut ke rumah sakit itu, Keadaan luka-lukanya tidak begitu mengerikan seperti Sulaeman SEORANG ANAK PEGAWAI UNIV. PADJADJARAN MENINGGAL DALAM TEMPAT SAMPAH YANG TERBAKAR Seorang anak umur 2 tahun. anak pegawai Kantor Universitas Padjadjaran di jalan Tjibeunjing S, tewas pula karena terjerumus ke dalam tempat sampah yang sedang terbakar.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,276,7617,gen-1796646744-Mk3lMW2BF876pvq1ByiG,2026-12-07T12:33:26+00:00,,"Informasi Artikel:
+- Judul Artikel: Supir Univ. Padjadjaran meninggal karena luka2 terbakar
+- Koran: Duta Pantjasila
+- Tanggal Publikasi: 7/1/1959
+- Halaman: 3
+
+Teks:
+""Djuga Mamat kemudian diangkut kerumah sakit itu, Keadaan luka2nja tidak begitu mengerikan seperti Sulaeman SEORANG ANAK PEGAWAI UNIV. PADJADJA RAN MENINGGAL DALAM TEMPAT SAMPAH JANG TERBAKAR Seorang anak umur 2 tahun. anak pegawai Kantor Universitas Padjadjaran didjalan Tjibeunjing S, tiwas pula karena terdjerumus kedalam tempat sampah jang sedang terbakar.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38941,"Kapal pelatih ,,Dewarutji dari ALRI telah mengachiri kundjungannja selama satu minggu di Republik Demokrasi Vietnam kemarin kemarin dan telah meninggalkan Haiphong.","Kapal pelatih ""Dewaruci"" dari ALRI telah mengakhiri kunjungannya selama satu minggu di Republik Demokrasi Vietnam kemarin-kemarin dan telah meninggalkan Haiphong.","Kapal pelatih ""Dewaruci"" dari ALRI telah mengakhiri kunjungannya selama satu minggu di Republik Demokrasi Vietnam kemarin-kemarin dan telah meninggalkan Haiphong.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,210,5644,gen-1796646806-v7n72dgvidE0o9C266OE,2026-12-07T12:34:14+00:00,,"Informasi Artikel:
+- Judul Artikel: Kapal Dewarutji meninggalkan Vietnam
+- Koran: Duta Pantjasila
+- Tanggal Publikasi: 7/1/1959
+- Halaman: 3
+
+Teks:
+""Kapal pelatih ,,Dewarutji dari ALRI telah mengachiri kundjungannja selama satu minggu di Republik Demokrasi Vietnam kemarin kemarin dan telah meninggalkan Haiphong.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38530,"Perdana Menteri Unie Sovjet Nikita Khrushchov dalam pidatonja dimuka sidang Gabungan Dewan Tertinggi (Parlemen), Dewan Uni dan Dewan Kebangsaan hari Kemis kemarin menjatakan, bahwa tahun 1959 akan ternjata didalam sedjarah sebagai tahun pertama pembangunan sebuah masjarakat komunis setjara besar2an di Unie Sovjet.","Perdana Menteri Unie Sovjet Nikita Khrushchov dalam pidatonya di muka sidang Gabungan Dewan Tertinggi (Parlemen), Dewan Uni dan Dewan Kebangsaan hari Kamis kemarin menyatakan, bahwa tahun 1959 akan ternyata di dalam sejarah sebagai tahun pertama pembangunan sebuah masyarakat komunis secara besar-besaran di Unie Sovjet.","Perdana Menteri Unie Sovjet Nikita Khrushchov dalam pidatonya di muka sidang Gabungan Dewan Tertinggi (Parlemen), Dewan Uni dan Dewan Kebangsaan hari Kamis kemarin menyatakan, bahwa tahun 1959 akan ternyata di dalam sejarah sebagai tahun pertama pembangunan sebuah masyarakat komunis secara besar-besaran di Unie Sovjet.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,248,1315,gen-1796646857-v4yu91gvpiZsWLWXZrqN,2026-12-07T12:34:27+00:00,,"Informasi Artikel:
+- Judul Artikel: pidato Khrushchov
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 1/16/1960
+- Halaman: 1
+
+Teks:
+""Perdana Menteri Unie Sovjet Nikita Khrushchov dalam pidatonja dimuka sidang Gabungan Dewan Tertinggi (Parlemen), Dewan Uni dan Dewan Kebangsaan hari Kemis kemarin menjatakan, bahwa tahun 1959 akan ternjata didalam sedjarah sebagai tahun pertama pembangunan sebuah masjarakat komunis setjara besar2an di Unie Sovjet.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38541,"Apakah tidak tertarik untuk lekas kawin?” Kontan sadja menteri jg termuda, good looking dan masih single itu menjawab: “Sekarang memang djaman revolusi, tapi bukan amuk2an Revolusi kita berentjana.","Apakah tidak tertarik untuk lekas kawin?"" Kontan saja menteri yang termuda, good looking dan masih single itu menjawab: ""Sekarang memang zaman revolusi, tapi bukan amuk-amukan Revolusi kita berencana.","""Apakah tidak tertarik untuk lekas kawin?"" Kontan saja menteri yang termuda, good looking dan masih single itu menjawab: ""Sekarang memang zaman revolusi, tapi bukan amuk-amukan Revolusi kita berencana.""",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,222,9312,gen-1796646868-r8rRi87tu3O4DmXiKEnY,2026-12-07T12:35:43+00:00,,"Informasi Artikel:
+- Judul Artikel: Achmadi, apakah kau tidak tertarik?
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 2/2/1960
+- Halaman: 1
+
+Teks:
+""Apakah tidak tertarik untuk lekas kawin?” Kontan sadja menteri jg termuda, good looking dan masih single itu menjawab: “Sekarang memang djaman revolusi, tapi bukan amuk2an Revolusi kita berentjana.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38646,Sovjet N Khrushchov hari Kemis kemarin menjerukan diadakannja suatu persekutuan resmi antara Perantjis dan Sovjet.,Soviet N Khrushchov hari Kamis kemarin menyerukan diadakannya suatu persekutuan resmi antara Prancis dan Soviet.,Soviet N Khrushchov hari Kamis kemarin menyerukan diadakannya suatu persekutuan resmi antara Prancis dan Soviet.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,215,5821,gen-1796646943-06isQWTv5Utbmh49DQWU,2026-12-07T12:36:30+00:00,,"Informasi Artikel:
+- Judul Artikel: Kruschov serukan diadakannja Pakta Non Agresi antara NATO Pakta Warsawa
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 3/26/1960
+- Halaman: 1
+
+Teks:
+""Sovjet N Khrushchov hari Kemis kemarin menjerukan diadakannja suatu persekutuan resmi antara Perantjis dan Sovjet.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38652,"Kami tidak hendak mengadakan perpetjahan antara Perantjis dan sekutu Baratnja, kata Khruschov Perdana Menteri Sovjet itu mengatakan djuga kerdjasama kedua negara kita tidak mempunjai batas Kepentingan ke 2 negara tidak bentrokan disegala tempat, demikian kata Khruschov.	Perdana Menteri Uni Soviet, Khrushchev, menyatakan bahwa pihaknya tidak bermaksud memecah belah Prancis dan sekutu Baratnya, serta menegaskan bahwa kerja sama antara kedua negara tidak memiliki batas karena kepentingan mereka tidak saling berbenturan di mana pun.
+38653	Indonesia Merdeka	1960-03-26	1	Njonja Jovanca Mengundang Njonja Hartini Sukarno ke Jugoslavia	NJONJA HARTINI telah diundang oleh Njonja Jovana Tito untuk mengunjungi Jugoslavia selama seminggu.	Nyonya Hartini telah diundang oleh Nyonya Jovanka Tito untuk mengunjungi Yugoslavia selama satu minggu.
+38654	Indonesia Merdeka	1960-03-26	1	Njonja Jovanca Mengundang Njonja Hartini Sukarno ke Jugoslavia	Isteri Presiden Joseph Broz Tito itu telah kenal dengan Njonja Hartini setjara pribadi pada waktu Njonja Tito menjertai suaminja mengundjungi Indonesia pada achir th.1958 jl dan telah berkesempatan untuk bersahabat dan beramah-tamah dengan Njonja Hartini.	Istri Presiden Josip Broz Tito telah mengenal Nyonya Hartini secara pribadi ketika ia mendampingi suaminya mengunjungi Indonesia pada akhir tahun 1958 yang lalu dan berkesempatan untuk menjalin persahabatan serta beramah-tamah dengan Nyonya Hartini.
+38656	Indonesia Merdeka	1960-03-26	1	Njonja Jovanca Mengundang Njonja Hartini Sukarno ke Jugoslavia	Waktu keberangkatannja masih akan di tentukan lebih landjut, tetapi undangan tsb diterima dengan baik oleh Njonja Hartini.	Waktu keberangkatannya masih akan ditentukan lebih lanjut, tetapi undangan tersebut diterima dengan baik oleh Nyonya Hartini.
+38657	Indonesia Merdeka	1960-03-26	1	,,Liga Demokrasi minta ditangguhkannja pembentukan DPR baru	Suatu Badan Kerdjasama antara partai dan organisasi dengan nama  Li ga Demokrasi"" dalam pernjataannja telah mengadjukan pertimbangan ke pada pemerintah, agar supaja dapat ditjari djalan dan tjara jang baik. demokratis dan konstitusionil untuk membentuk DPR jang demokratis.","Perdana Menteri Uni Soviet, Khrushchev, menyatakan bahwa pihaknya tidak bermaksud memecah belah Prancis dan sekutu Baratnya, serta menegaskan bahwa kerja sama antara kedua negara tidak memiliki batas karena kepentingan mereka tidak saling berbenturan di mana pun.","Perdana Menteri Uni Soviet, Khrushchev, menyatakan bahwa pihaknya tidak bermaksud memecah belah Prancis dan sekutu Baratnya, serta menegaskan bahwa kerja sama antara kedua negara tidak memiliki batas karena kepentingan mereka tidak saling berbenturan di mana pun.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,763,12578,gen-1796646991-EgKXsTE6rTu62KiGUBbZ,2026-12-07T12:37:54+00:00,,"Informasi Artikel:
+- Judul Artikel: Kruschov serukan diadakannja Pakta Non Agresi antara NATO Pakta Warsawa
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 3/26/1960
+- Halaman: 1
+
+Teks:
+""Kami tidak hendak mengadakan perpetjahan antara Perantjis dan sekutu Baratnja, kata Khruschov Perdana Menteri Sovjet itu mengatakan djuga kerdjasama kedua negara kita tidak mempunjai batas Kepentingan ke 2 negara tidak bentrokan disegala tempat, demikian kata Khruschov.	Perdana Menteri Uni Soviet, Khrushchev, menyatakan bahwa pihaknya tidak bermaksud memecah belah Prancis dan sekutu Baratnya, serta menegaskan bahwa kerja sama antara kedua negara tidak memiliki batas karena kepentingan mereka tidak saling berbenturan di mana pun.
+38653	Indonesia Merdeka	1960-03-26	1	Njonja Jovanca Mengundang Njonja Hartini Sukarno ke Jugoslavia	NJONJA HARTINI telah diundang oleh Njonja Jovana Tito untuk mengunjungi Jugoslavia selama seminggu.	Nyonya Hartini telah diundang oleh Nyonya Jovanka Tito untuk mengunjungi Yugoslavia selama satu minggu.
+38654	Indonesia Merdeka	1960-03-26	1	Njonja Jovanca Mengundang Njonja Hartini Sukarno ke Jugoslavia	Isteri Presiden Joseph Broz Tito itu telah kenal dengan Njonja Hartini setjara pribadi pada waktu Njonja Tito menjertai suaminja mengundjungi Indonesia pada achir th.1958 jl dan telah berkesempatan untuk bersahabat dan beramah-tamah dengan Njonja Hartini.	Istri Presiden Josip Broz Tito telah mengenal Nyonya Hartini secara pribadi ketika ia mendampingi suaminya mengunjungi Indonesia pada akhir tahun 1958 yang lalu dan berkesempatan untuk menjalin persahabatan serta beramah-tamah dengan Nyonya Hartini.
+38656	Indonesia Merdeka	1960-03-26	1	Njonja Jovanca Mengundang Njonja Hartini Sukarno ke Jugoslavia	Waktu keberangkatannja masih akan di tentukan lebih landjut, tetapi undangan tsb diterima dengan baik oleh Njonja Hartini.	Waktu keberangkatannya masih akan ditentukan lebih lanjut, tetapi undangan tersebut diterima dengan baik oleh Nyonya Hartini.
+38657	Indonesia Merdeka	1960-03-26	1	,,Liga Demokrasi minta ditangguhkannja pembentukan DPR baru	Suatu Badan Kerdjasama antara partai dan organisasi dengan nama  Li ga Demokrasi"" dalam pernjataannja telah mengadjukan pertimbangan ke pada pemerintah, agar supaja dapat ditjari djalan dan tjara jang baik. demokratis dan konstitusionil untuk membentuk DPR jang demokratis.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38553,Menlu selandjutnja mengemukakan bahwa Khruschov sendiri telah memberikan tiga sjarat penting untuk mentjiptakan perdamaian jang sebenarnya: 1. Melenjapkan perang dingin dan perlombaan persendjataan 2. Perdjuangan jg sungguh2 untuk melenjapkan kemelaratan dan perekonominja jg kurang madju dan 3 Melenjapkan kolonialisme.,Menlu selanjutnya mengemukakan bahwa Khruschov sendiri telah memberikan tiga syarat penting untuk menciptakan perdamaian yang sebenarnya: 1. Melenyapkan perang dingin dan perlombaan persenjataan 2. Perjuangan yang sungguh-sungguh untuk melenyapkan kemelaratan dan perekonomiannya yang kurang maju dan 3 Melenyapkan kolonialisme.,Menlu selanjutnya mengemukakan bahwa Khruschov sendiri telah memberikan tiga syarat penting untuk menciptakan perdamaian yang sebenarnya: 1. Melenyapkan perang dingin dan perlombaan persenjataan 2. Perjuangan yang sungguh-sungguh untuk melenyapkan kemelaratan dan perekonomiannya yang kurang maju dan 3 Melenyapkan kolonialisme.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,279,5945,gen-1796647075-6t5PajSPPIFlYijde8kk,2026-12-07T12:38:38+00:00,,"Informasi Artikel:
+- Judul Artikel: 3 sjarat penting jg. telah diterima Khruschov dlm. kundjungannja jg. sukses di Indonesia
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 3/4/1960
+- Halaman: 1
+
+Teks:
+""Menlu selandjutnja mengemukakan bahwa Khruschov sendiri telah memberikan tiga sjarat penting untuk mentjiptakan perdamaian jang sebenarnya: 1. Melenjapkan perang dingin dan perlombaan persendjataan 2. Perdjuangan jg sungguh2 untuk melenjapkan kemelaratan dan perekonominja jg kurang madju dan 3 Melenjapkan kolonialisme.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38568,"Ini adalah merupakan satu bagian dari 2/3 penduduk dunia jang sedang mengadakan revolusi untuk mentjari hidup jang lebih baik, mentjiptakan keadilan sosial, mentjari dasar jang kokoh bagi hubungan antar negara.","Ini adalah merupakan satu bagian dari 2/3 penduduk dunia yang sedang mengadakan revolusi untuk mencari hidup yang lebih baik, menciptakan keadilan sosial, mencari dasar yang kokoh bagi hubungan antarnegara.","""Ini adalah merupakan satu bagian dari 2/3 penduduk dunia yang sedang mengadakan revolusi untuk mencari hidup yang lebih baik, menciptakan keadilan sosial, mencari dasar yang kokoh bagi hubungan antarnegara.""",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,234,837,gen-1796647119-szkmX6DDzKo7hz3hYVZH,2026-12-07T12:38:46+00:00,,"Informasi Artikel:
+- Judul Artikel: 3 sjarat penting jg. telah diterima Khruschov dlm. kundjungannja jg. sukses di Indonesia
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 3/4/1960
+- Halaman: 1
+
+Teks:
+""Ini adalah merupakan satu bagian dari 2/3 penduduk dunia jang sedang mengadakan revolusi untuk mentjari hidup jang lebih baik, mentjiptakan keadilan sosial, mentjari dasar jang kokoh bagi hubungan antar negara.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38680,",,Saja kira harus alasan2 menerima pengunduran diri Kamran Woroshilov jg berterima kasih kepadanja segala pekerjaannja jg telah didjalankan dgn Saik dan berani ,,kata perdana menteri Uni Sovjet.","""Saya kira harus alasan-alasan menerima pengunduran diri Kamran Woroshilov juga berterima kasih kepadanya segala pekerjaannya juga telah dijalankan dengan baik dan berani,"" kata perdana menteri Uni Soviet.","""Saya kira harus alasan-alasan menerima pengunduran diri Kamran Woroshilov juga berterima kasih kepadanya segala pekerjaannya juga telah dijalankan dengan baik dan berani,"" kata perdana menteri Uni Soviet.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,237,32337,gen-1796647127-XgWs669KcGIMhNGvlliY,2026-12-07T12:42:56+00:00,,"Informasi Artikel:
+- Judul Artikel: Woroshilov mengundurkan diri sebagai Kepala Negara Sovjet Lionid Brejnev sebagai penggantinya
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 5/10/1960
+- Halaman: 1
+
+Teks:
+"",,Saja kira harus alasan2 menerima pengunduran diri Kamran Woroshilov jg berterima kasih kepadanja segala pekerjaannja jg telah didjalankan dgn Saik dan berani ,,kata perdana menteri Uni Sovjet.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38682,Ia kemudian mengusulkankan agar Worosilov dipilih mendjadi anggota Presidium Sovjet tertinggi URSS.,Ia kemudian mengusulkan agar Worosilov dipilih menjadi anggota Presidium Soviet tertinggi URSS.,Ia kemudian mengusulkan agar Worosilov dipilih menjadi anggota Presidium Soviet tertinggi URSS.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google AI Studio,,stop,208,2717,gen-1796647377-cidDepGhb6FrAl0kgYod,2026-12-07T12:43:34+00:00,,"Informasi Artikel:
+- Judul Artikel: Woroshilov mengundurkan diri sebagai Kepala Negara Sovjet Lionid Brejnev sebagai penggantinya
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 5/10/1960
+- Halaman: 1
+
+Teks:
+""Ia kemudian mengusulkankan agar Worosilov dipilih mendjadi anggota Presidium Sovjet tertinggi URSS.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38685,Leonid Brejnov telah dipilih adalah merupakan kepala negara Uni Sovjet jg keempat.,Leonid Brejnov telah dipilih adalah merupakan kepala negara Uni Sovjet yang keempat.,Leonid Brejnov telah dipilih adalah merupakan kepala negara Uni Sovjet yang keempat.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,203,6767,gen-1796647414-8zdV8k48CEFW9Ru43MUC,2026-12-07T12:44:29+00:00,,"Informasi Artikel:
+- Judul Artikel: Woroshilov mengundurkan diri sebagai Kepala Negara Sovjet Lionid Brejnev sebagai penggantinya
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 5/10/1960
+- Halaman: 1
+
+Teks:
+""Leonid Brejnov telah dipilih adalah merupakan kepala negara Uni Sovjet jg keempat.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38688,"KEDUA DIPEGANG OLEH “DENDANG R A” DENGAN NILAI 163, ORKES “KURIDING GONDOL” HADIAH III DENGAN ANGKA 155.","Kedua dipegang oleh “Dendang R A” dengan nilai 163, orkes “Kuriding Gondol” hadiah III dengan angka 155.","Kedua dipegang oleh “Dendang R A” dengan nilai 163, orkes “Kuriding Gondol” hadiah III dengan angka 155.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,234,5885,gen-1796647470-aJy68TL0dCMjPx8lwl7h,2026-12-07T12:45:19+00:00,,"Informasi Artikel:
+- Judul Artikel: Irama Samudra tjakup hadiah I Putri Ria Band di kotai Pemenang Kehormatan
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 5/10/1960
+- Halaman: 1
+
+Teks:
+""KEDUA DIPEGANG OLEH “DENDANG R A” DENGAN NILAI 163, ORKES “KURIDING GONDOL” HADIAH III DENGAN ANGKA 155.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38735,"Menteri Keamanan dalam tjeramah ini menjatakan ,,pertahanan jg kita anut selama ini, adalah berdasarkan systeem untuk menggerakkan dan mengerahkan tenaga mausia dalam rangka pembinaan Pertahanan Rakjat total.","Menteri Keamanan dalam ceramah ini menyatakan, ""pertahanan yang kita anut selama ini, adalah berdasarkan sistem untuk menggerakkan dan mengerahkan tenaga manusia dalam rangka pembinaan Pertahanan Rakyat total.""","Menteri Keamanan dalam ceramah ini menyatakan, ""pertahanan yang kita anut selama ini, adalah berdasarkan sistem untuk menggerakkan dan mengerahkan tenaga manusia dalam rangka pembinaan Pertahanan Rakyat total.""",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,229,1418,gen-1796647519-2eIYPmYqtYBwZP4sYRPJ,2026-12-07T12:45:31+00:00,,"Informasi Artikel:
+- Judul Artikel: Tjeramah J. M. Menteri KeamananDidepan para Mahasiswa ULM dan APK
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 5/10/1960
+- Halaman: 1
+
+Teks:
+""Menteri Keamanan dalam tjeramah ini menjatakan ,,pertahanan jg kita anut selama ini, adalah berdasarkan systeem untuk menggerakkan dan mengerahkan tenaga mausia dalam rangka pembinaan Pertahanan Rakjat total.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38736,"Didalam bidang pertahanan itu, ada istilah perang konvensionil, perang nuclear, dan per­ang territorial atau perang wilajah.","Di dalam bidang pertahanan itu, ada istilah perang konvensional, perang nuklir, dan perang teritorial atau perang wilayah.","Di dalam bidang pertahanan itu, ada istilah perang konvensional, perang nuklir, dan perang teritorial atau perang wilayah.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,212,699,gen-1796647531-jjH2vjs2s54WKG4nTf0E,2026-12-07T12:45:38+00:00,,"Informasi Artikel:
+- Judul Artikel: Tjeramah J. M. Menteri KeamananDidepan para Mahasiswa ULM dan APK
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 5/10/1960
+- Halaman: 1
+
+Teks:
+""Didalam bidang pertahanan itu, ada istilah perang konvensionil, perang nuclear, dan per­ang territorial atau perang wilajah.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38765,"Panglima KODAM XII Tandjung­pura Kolonel Sudharmo sementara itu menjatakan terima kasih kepada masjarakat Kal-Barat atas ketaatan masjarakat akan peraturan tsb selama ini, sehingga tertjipta suatu politis ke ­ruat di daerah itu jg sangat dibutuhkan untuk memusatkan pikiran kepada pembangunan daerah Kalau beberapa waktu jl. supir2 oplet telah berhasil memaksa para penumpangnja untuk membajar ongkos rata2 dua kali lipat dari ongkos sebelum Djanuari 1950 ji dengan alasan2, bahwa djalan2 raja rusak dan mengakibatkan mudahnja kerusakan2 mobil atau harga bensin jang naik, maka sekarang mereka telah menapunjai tjara baru pula, jaitu praktis tidak mau menerima pembajaran jang sesuai dengan peraturan pemerintah.","Panglima KODAM XII Tandjungpura Kolonel Sudharmo sementara itu menyatakan terima kasih kepada masyarakat Kal-Barat atas ketaatan masyarakat akan peraturan tersebut selama ini, sehingga tercipta suatu politis keruat di daerah itu yang sangat dibutuhkan untuk memusatkan pikiran kepada pembangunan daerah. Kalau beberapa waktu yang lalu sopir-sopir oplet telah berhasil memaksa para penumpangnya untuk membayar ongkos rata-rata dua kali lipat dari ongkos sebelum Januari 1950 yi dengan alasan-alasan, bahwa jalan-jalan raya rusak dan mengakibatkan mudahnya kerusakan-kerusakan mobil atau harga bensin yang naik, maka sekarang mereka telah mempunyai cara baru pula, yaitu praktis tidak mau menerima pembayaran yang sesuai dengan peraturan pemerintah.","Panglima KODAM XII Tandjungpura Kolonel Sudharmo sementara itu menyatakan terima kasih kepada masyarakat Kal-Barat atas ketaatan masyarakat akan peraturan tersebut selama ini, sehingga tercipta suatu politis keruat di daerah itu yang sangat dibutuhkan untuk memusatkan pikiran kepada pembangunan daerah. Kalau beberapa waktu yang lalu sopir-sopir oplet telah berhasil memaksa para penumpangnya untuk membayar ongkos rata-rata dua kali lipat dari ongkos sebelum Januari 1950 yi dengan alasan-alasan, bahwa jalan-jalan raya rusak dan mengakibatkan mudahnya kerusakan-kerusakan mobil atau harga bensin yang naik, maka sekarang mereka telah mempunyai cara baru pula, yaitu praktis tidak mau menerima pembayaran yang sesuai dengan peraturan pemerintah.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,335,5148,gen-1796647538-uvMNrwqbR2OzGoBwfcQV,2026-12-07T12:46:20+00:00,,"Informasi Artikel:
+- Judul Artikel: Larangan ditjabut
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 6/16/1960
+- Halaman: 1
+
+Teks:
+""Panglima KODAM XII Tandjung­pura Kolonel Sudharmo sementara itu menjatakan terima kasih kepada masjarakat Kal-Barat atas ketaatan masjarakat akan peraturan tsb selama ini, sehingga tertjipta suatu politis ke ­ruat di daerah itu jg sangat dibutuhkan untuk memusatkan pikiran kepada pembangunan daerah Kalau beberapa waktu jl. supir2 oplet telah berhasil memaksa para penumpangnja untuk membajar ongkos rata2 dua kali lipat dari ongkos sebelum Djanuari 1950 ji dengan alasan2, bahwa djalan2 raja rusak dan mengakibatkan mudahnja kerusakan2 mobil atau harga bensin jang naik, maka sekarang mereka telah menapunjai tjara baru pula, jaitu praktis tidak mau menerima pembajaran jang sesuai dengan peraturan pemerintah.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38771,Para penjelidik tjuatja angkatan udara AS di Djepang hari Minggu melaporkan bhw angin tsb jg berubah mendjadi taifun ketika sampai di Hongkong itu menurut peajelidikan terachir terdapat 433 mil selatan tenggara dari Tokio sambil bergerak dgn ketjepatan 40 mil sedjam.,Para penyelidik cuaca angkatan udara AS di Jepang hari Minggu melaporkan bahwa angin tersebut juga berubah menjadi taifun ketika sampai di Hongkong itu menurut penyelidikan terakhir terdapat 433 mil selatan tenggara dari Tokio sambil bergerak dengan kecepatan 40 mil sejam.,Para penyelidik cuaca angkatan udara AS di Jepang hari Minggu melaporkan bahwa angin tersebut juga berubah menjadi taifun ketika sampai di Hongkong itu menurut penyelidikan terakhir terdapat 433 mil selatan tenggara dari Tokio sambil bergerak dengan kecepatan 40 mil sejam.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,251,1299,gen-1796647580-996ZIwNnDqGW0fyrWaMK,2026-12-07T12:46:31+00:00,,"Informasi Artikel:
+- Judul Artikel: Topan ,,Mary’’ menudju Djepang setelah merusakkan Hongkong
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 6/16/1960
+- Halaman: 1
+
+Teks:
+""Para penjelidik tjuatja angkatan udara AS di Djepang hari Minggu melaporkan bhw angin tsb jg berubah mendjadi taifun ketika sampai di Hongkong itu menurut peajelidikan terachir terdapat 433 mil selatan tenggara dari Tokio sambil bergerak dgn ketjepatan 40 mil sedjam.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38830,"Ini menurut sdr tsb sesuai dgn keadilan sosial dan prikemaniusiaan Sdr H. Saberi tetap tidak menjetudjui kenaikan tarip, sdr. anang atjil dapat menjetudjui pendapat sdr mas Ripaie (bersambung ke hal-2) Menteri Pertama Ir.Djuanda Kartawidjaja beserta Njonja tiba hari Sabtu kemarin di Tasjkent dari New Delhi dgn menumpang pesawat istimewa TU 104 dalam kundjungan persahabatan ke Uni Sovjet atas undangan ketua Dewan Menteri URSS Nikita Khruschev Dalam rombongannja termasuk al. Menteri Pembangunan dan Perindustrian, Chaerul Saleh.","Ini menurut saudara tersebut sesuai dengan keadilan sosial dan perikemanusiaan Saudara H. Saberi tetap tidak menyetujui kenaikan tarif, saudara anang atjil dapat menyetujui pendapat saudara mas Ripaie (bersambung ke halaman 2) Menteri Pertama Ir. Djuanda Kartawidjaja beserta Nyonya tiba hari Sabtu kemarin di Tasjkent dari New Delhi dengan menumpang pesawat istimewa TU 104 dalam kunjungan persahabatan ke Uni Sovjet atas undangan ketua Dewan Menteri URSS Nikita Khruschev Dalam rombongannya termasuk antara lain Menteri Pembangunan dan Perindustrian, Chaerul Saleh.","Ini menurut saudara tersebut sesuai dengan keadilan sosial dan perikemanusiaan Saudara H. Saberi tetap tidak menyetujui kenaikan tarif, saudara anang atjil dapat menyetujui pendapat saudara mas Ripaie (bersambung ke halaman 2) Menteri Pertama Ir. Djuanda Kartawidjaja beserta Nyonya tiba hari Sabtu kemarin di Tasjkent dari New Delhi dengan menumpang pesawat istimewa TU 104 dalam kunjungan persahabatan ke Uni Sovjet atas undangan ketua Dewan Menteri URSS Nikita Khruschev Dalam rombongannya termasuk antara lain Menteri Pembangunan dan Perindustrian, Chaerul Saleh.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,363,1978,gen-1796647591-qkAqKraZsemoPQsgcXi9,2026-12-07T12:46:45+00:00,,"Informasi Artikel:
+- Judul Artikel: R.S. Ulin tho. 1959 tekor lebih dari Rp. 500.000 Hasil sidang DPRD sw.k. I kalsel. tgl 10 Djuni 1960
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 6/16/1960
+- Halaman: 1
+
+Teks:
+""Ini menurut sdr tsb sesuai dgn keadilan sosial dan prikemaniusiaan Sdr H. Saberi tetap tidak menjetudjui kenaikan tarip, sdr. anang atjil dapat menjetudjui pendapat sdr mas Ripaie (bersambung ke hal-2) Menteri Pertama Ir.Djuanda Kartawidjaja beserta Njonja tiba hari Sabtu kemarin di Tasjkent dari New Delhi dgn menumpang pesawat istimewa TU 104 dalam kundjungan persahabatan ke Uni Sovjet atas undangan ketua Dewan Menteri URSS Nikita Khruschev Dalam rombongannja termasuk al. Menteri Pembangunan dan Perindustrian, Chaerul Saleh.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38858,Batu intan terbesar dan terindah jang pernah dilihat dihadapan umum akan didjual ditoko Chris… London tgl 5 Djuli.,Batu intan terbesar dan terindah yang pernah dilihat di hadapan umum akan dijual di toko Chris… London tanggal 5 Juli.,Batu intan terbesar dan terindah yang pernah dilihat di hadapan umum akan dijual di toko Chris… London tanggal 5 Juli.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,203,696,gen-1796647605-EIbfAsIl4cErK2zE2VzO,2026-12-07T12:46:51+00:00,,"Informasi Artikel:
+- Judul Artikel: Batu Intan terbesar dunia akan didjual
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 6/30/1960
+- Halaman: 1
+
+Teks:
+""Batu intan terbesar dan terindah jang pernah dilihat dihadapan umum akan didjual ditoko Chris… London tgl 5 Djuli.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38863,"Dari Menteri2 Kabinet Kerdja jg hadir dlm pembukaan tsb adalah wkl Menteri Pertama Leimena; MKN, jenderal Nasution, Menteri Dalam Negeri/Otonomi Daerah Ipik Gandamana dan Sekdjen Menteri Perhubungan Laut Ir.Abdul Mutalib, Menteri Djaksa Agung Mr Gunawan dan Menteri Notohamiprodjo.","Dari Menteri-menteri Kabinet Kerja juga hadir dalam pembukaan tersebut adalah Wakil Menteri Pertama Leimena; MKN, Jenderal Nasution, Menteri Dalam Negeri/Otonomi Daerah Ipik Gandamana dan Sekjen Menteri Perhubungan Laut Ir. Abdul Mutalib, Menteri Jaksa Agung Mr. Gunawan dan Menteri Notohamiprodjo.","Dari Menteri-menteri Kabinet Kerja juga hadir dalam pembukaan tersebut adalah Wakil Menteri Pertama Leimena; MKN, Jenderal Nasution, Menteri Dalam Negeri/Otonomi Daerah Ipik Gandamana dan Sekjen Menteri Perhubungan Laut Ir. Abdul Mutalib, Menteri Jaksa Agung Mr. Gunawan dan Menteri Notohamiprodjo.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,254,1980,gen-1796647612-Pg2ZYGFXAJPjGGfzBkJc,2026-12-07T12:47:07+00:00,,"Informasi Artikel:
+- Judul Artikel: Konperensi Gubernur2/KDH se-Indonesia dibuka
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 6/30/1960
+- Halaman: 1
+
+Teks:
+""Dari Menteri2 Kabinet Kerdja jg hadir dlm pembukaan tsb adalah wkl Menteri Pertama Leimena; MKN, jenderal Nasution, Menteri Dalam Negeri/Otonomi Daerah Ipik Gandamana dan Sekdjen Menteri Perhubungan Laut Ir.Abdul Mutalib, Menteri Djaksa Agung Mr Gunawan dan Menteri Notohamiprodjo.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+38869,Menurut keterangan musjawarah itu terutama utk membitjarakan pelaksanaan Usdekisasi pemerintah daerah dan DPR Sementara serta penjesuaian DPRD Sementara dgn DPR Gotong Rojong.,Menurut keterangan musyawarah itu terutama untuk membicarakan pelaksanaan Usdekisasi pemerintah daerah dan DPR Sementara serta penyesuaian DPRD Sementara dengan DPR Gotong Royong.,Menurut keterangan musyawarah itu terutama untuk membicarakan pelaksanaan Usdekisasi pemerintah daerah dan DPR Sementara serta penyesuaian DPRD Sementara dengan DPR Gotong Royong.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,211,674,gen-1796647627-PimgRR6XqUmFw9fn8Ecj,2026-12-07T12:47:14+00:00,,"Informasi Artikel:
+- Judul Artikel: Konperensi Gubernur2/KDH se-Indonesia dibuka
+- Koran: Indonesia Merdeka
+- Tanggal Publikasi: 6/30/1960
+- Halaman: 1
+
+Teks:
+""Menurut keterangan musjawarah itu terutama utk membitjarakan pelaksanaan Usdekisasi pemerintah daerah dan DPR Sementara serta penjesuaian DPRD Sementara dgn DPR Gotong Rojong.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39014,Pasukan tank PBB jang kelima bergerak madju 9 mil melalui djalan raya Seoul-Kumhwa kedesa Chigyong jang kemudian dibakar.,Pasukan tank PBB yang kelima bergerak maju 9 mil melalui jalan raya Seoul-Kumhwa ke desa Chigyong yang kemudian dibakar.,Pasukan tank PBB yang kelima bergerak maju 9 mil melalui jalan raya Seoul-Kumhwa ke desa Chigyong yang kemudian dibakar.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,220,761,gen-1796647634-6LwaUlBI2mjWsZm1CmXk,2026-12-07T12:47:23+00:00,,"Informasi Artikel:
+- Judul Artikel: Pasukan-Pasukan Utara Mundur disemua Sektor Pertempuran udara di sungai Yalu
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 4/20/1951
+- Halaman: 3
+
+Teks:
+""Pasukan tank PBB jang kelima bergerak madju 9 mil melalui djalan raya Seoul-Kumhwa kedesa Chigyong jang kemudian dibakar.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39028,"Sementara itu Amerika memberi tahukan setjara djelas kepada Ing-eris, bahwa Amerika menghendaki kerdja-sama jang sungguh2 antara Iran dan Maskapai minjak Inggeris-Iran, supaja minjak tanah dari Iran tetap mengalir ke Eropa Barat.","Sementara itu Amerika memberitahukan secara jelas kepada Inggris, bahwa Amerika menghendaki kerja sama yang sungguh-sungguh antara Iran dan Maskapai minyak Inggris-Iran, supaya minyak tanah dari Iran tetap mengalir ke Eropa Barat.","Sementara itu Amerika memberitahukan secara jelas kepada Inggris, bahwa Amerika menghendaki kerja sama yang sungguh-sungguh antara Iran dan Maskapai minyak Inggris-Iran, supaya minyak tanah dari Iran tetap mengalir ke Eropa Barat.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,249,862,gen-1796647643-OSAgfHOC25kDDkRqhZv4,2026-12-07T12:47:30+00:00,,"Informasi Artikel:
+- Judul Artikel: Akal Inggeris Orisil Minjak didalam tanah; milik Iran; bangunan2 diatasnja: milik Inggeris
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 4/20/1951
+- Halaman: 3
+
+Teks:
+""Sementara itu Amerika memberi tahukan setjara djelas kepada Ing-eris, bahwa Amerika menghendaki kerdja-sama jang sungguh2 antara Iran dan Maskapai minjak Inggeris-Iran, supaja minjak tanah dari Iran tetap mengalir ke Eropa Barat.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39186,"Gambar2 Kepala Negara Asing jang masih hidup tidak dibolehkan dibawa, dipasang atau digantungkan ditempat2 umum.","Gambar-gambar Kepala Negara Asing yang masih hidup tidak dibolehkan dibawa, dipasang atau digantungkan di tempat-tempat umum.","Gambar-gambar Kepala Negara Asing yang masih hidup tidak dibolehkan dibawa, dipasang atau digantungkan di tempat-tempat umum.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,213,1140,gen-1796647651-o3YRSMI9STMjOxr1TpZq,2026-12-07T12:47:44+00:00,,"Informasi Artikel:
+- Judul Artikel: Gambar2 Muso CS dan Tan Malaka: Tidak boleh dipertunjudkkan depan umum
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 4/21/1952
+- Halaman: 3
+
+Teks:
+""Gambar2 Kepala Negara Asing jang masih hidup tidak dibolehkan dibawa, dipasang atau digantungkan ditempat2 umum.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39298,"Dalam keadaan menggeletak diatas kanvas dengan tangan kanannja gelantungan atas tambang bawah dari gelanggang dan kaki kanannja jang mentjoba2 dinaikkan keatas tambang, refree Tommy Gilmore ,,menghitung habis"" Graziano.","Dalam keadaan menggeletak di atas kanvas dengan tangan kanannya gelantungan atas tambang bawah dari gelanggang dan kaki kanannya yang mencoba-coba dinaikkan ke atas tambang, refree Tommy Gilmore ""menghitung habis"" Graziano.","Dalam keadaan menggeletak di atas kanvas dengan tangan kanannya gelantungan atas tambang bawah dari gelanggang dan kaki kanannya yang mencoba-coba dinaikkan ke atas tambang, refree Tommy Gilmore ""menghitung habis"" Graziano.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,233,10103,gen-1796647665-Gv4KkXc7JGVe0AgyDtxK,2026-12-07T12:49:02+00:00,,"Informasi Artikel:
+- Judul Artikel: Ray Robinson pukul Knockout Graziano dalam babak ke III
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 4/21/1952
+- Halaman: 3
+
+Teks:
+""Dalam keadaan menggeletak diatas kanvas dengan tangan kanannja gelantungan atas tambang bawah dari gelanggang dan kaki kanannja jang mentjoba2 dinaikkan keatas tambang, refree Tommy Gilmore ,,menghitung habis"" Graziano.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39308,Ini dianggap perlu melihat angka ekspor tahun lalu sudah merosot mendjadi  dari ekspor kapok pada tahun 1938.,Ini dianggap perlu melihat angka ekspor tahun lalu sudah merosot menjadi dari ekspor kapok pada tahun 1938.,Ini dianggap perlu melihat angka ekspor tahun lalu sudah merosot menjadi dari ekspor kapok pada tahun 1938.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,207,652,gen-1796647743-EWh01XQ42EMuzqa952LF,2026-12-07T12:49:09+00:00,,"Informasi Artikel:
+- Judul Artikel: Pembentukan ""Pusat Organisasi Kapok""
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 4/21/1952
+- Halaman: 3
+
+Teks:
+""Ini dianggap perlu melihat angka ekspor tahun lalu sudah merosot mendjadi  dari ekspor kapok pada tahun 1938.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39344,"Badjak2 laut jang terdiri dari sukubangsa Moro ketika hari Senin jang lalu, telah membunuh kira2 500 orang penduduk pulau Dalawag, jang letaknja dekat pantai Kalimantan Utara Inggeris.","Bajak-bajak laut yang terdiri dari suku bangsa Moro ketika hari Senin yang lalu, telah membunuh kira-kira 500 orang penduduk pulau Dalawag, yang letaknya dekat pantai Kalimantan Utara Inggris.","Bajak-bajak laut yang terdiri dari suku bangsa Moro ketika hari Senin yang lalu, telah membunuh kira-kira 500 orang penduduk pulau Dalawag, yang letaknya dekat pantai Kalimantan Utara Inggris.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,229,840,gen-1796647750-htJulBclMOE12BUHQW1o,2026-12-07T12:49:17+00:00,,"Informasi Artikel:
+- Judul Artikel: Badjak Laut Moro Bunuh 500 orang Penduduk Pulau Dalawag
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 5/16/1952
+- Halaman: 3
+
+Teks:
+""Badjak2 laut jang terdiri dari sukubangsa Moro ketika hari Senin jang lalu, telah membunuh kira2 500 orang penduduk pulau Dalawag, jang letaknja dekat pantai Kalimantan Utara Inggeris.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39355,"Dadoo presiden Kongres India di Afrika Selatan, telah menerima seputjuk surat dari menteri kehakiman negeri tadi  Charles Swart  jang mengandung perintah supaja ia dalam tempo 30 hari keluar dari Kongres.","Dadoo presiden Kongres India di Afrika Selatan, telah menerima sepucuk surat dari menteri kehakiman negeri tadi Charles Swart yang mengandung perintah supaya ia dalam tempo 30 hari keluar dari Kongres.","Dadoo presiden Kongres India di Afrika Selatan, telah menerima sepucuk surat dari menteri kehakiman negeri tadi Charles Swart yang mengandung perintah supaya ia dalam tempo 30 hari keluar dari Kongres.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,222,885,gen-1796647758-gu0SrSEA7ilqTpVX7p2N,2026-12-07T12:49:25+00:00,,"Informasi Artikel:
+- Judul Artikel: Ketua Kongres India Afrika Selatan supaja berhenti
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 5/16/1952
+- Halaman: 3
+
+Teks:
+""Dadoo presiden Kongres India di Afrika Selatan, telah menerima seputjuk surat dari menteri kehakiman negeri tadi  Charles Swart  jang mengandung perintah supaja ia dalam tempo 30 hari keluar dari Kongres.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39369,"Selandjutnja Lim menjatakan, tadinja P5 mengira pertemuan rubber studie-groep di Ottawa baru ini djuga akan menghasilkan suasana baik, Ternjata sekarang, menurut jang diberitakan oleh Sadjarwo, konperensi tersebut tidak menghasilkan apa2.","Selanjutnya Lim menyatakan, tadinya P5 mengira pertemuan rubber studie-groep di Ottawa baru ini juga akan menghasilkan suasana baik, ternyata sekarang, menurut yang diberitakan oleh Sadjarwo, konferensi tersebut tidak menghasilkan apa-apa.","Selanjutnya Lim menyatakan, tadinya P5 mengira pertemuan rubber studie-groep di Ottawa baru ini juga akan menghasilkan suasana baik, ternyata sekarang, menurut yang diberitakan oleh Sadjarwo, konferensi tersebut tidak menghasilkan apa-apa.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,232,1810,gen-1796647765-7JX1IF4HOjtyjqo6Zey2,2026-12-07T12:49:42+00:00,,"Informasi Artikel:
+- Judul Artikel: Tindakan positif perlu dilakukan untuk petjahkan soal karet
+
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 5/16/1952
+- Halaman: 3
+
+Teks:
+""Selandjutnja Lim menjatakan, tadinja P5 mengira pertemuan rubber studie-groep di Ottawa baru ini djuga akan menghasilkan suasana baik, Ternjata sekarang, menurut jang diberitakan oleh Sadjarwo, konperensi tersebut tidak menghasilkan apa2.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39393,"Diduganja mulai bulan Djuni export akan sangat kurang sekali, dan Djuli dapat dikatakan tidak ada, kalau keadaan pasar tidak berobah.","Diduganya mulai bulan Juni ekspor akan sangat kurang sekali, dan Juli dapat dikatakan tidak ada, kalau keadaan pasar tidak berubah.","Diduganya mulai bulan Juni ekspor akan sangat kurang sekali, dan Juli dapat dikatakan tidak ada, kalau keadaan pasar tidak berubah.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,207,616,gen-1796647783-6nEv1RLVSsOBMjXB2tHF,2026-12-07T12:49:47+00:00,,"Informasi Artikel:
+- Judul Artikel: Tindakan positif perlu dilakukan untuk petjahkan soal karet
+
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 5/16/1952
+- Halaman: 3
+
+Teks:
+""Diduganja mulai bulan Djuni export akan sangat kurang sekali, dan Djuli dapat dikatakan tidak ada, kalau keadaan pasar tidak berobah.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39508,Atjara terachir dari peresmian gedung tsb. oleh anak2 JPAT di adakan njanjian2 serta mainan2 kanak2 jang disaksikan oleh para tamu Masjarakat harus bantu.,Acara terakhir dari peresmian gedung tersebut oleh anak-anak JPAT diadakan nyanyian-nyanyian serta mainan-mainan kanak-kanak yang disaksikan oleh para tamu Masyarakat harus bantu.,Acara terakhir dari peresmian gedung tersebut oleh anak-anak JPAT diadakan nyanyian-nyanyian serta mainan-mainan kanak-kanak yang disaksikan oleh para tamu Masyarakat harus bantu.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,223,2122,gen-1796647788-vUHyb5t5IKVziY9IMv2G,2026-12-07T12:50:08+00:00,,"Informasi Artikel:
+- Judul Artikel: Gedung J.P.A.T diresmikan
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 8/10/1954
+- Halaman: 3
+
+Teks:
+""Atjara terachir dari peresmian gedung tsb. oleh anak2 JPAT di adakan njanjian2 serta mainan2 kanak2 jang disaksikan oleh para tamu Masjarakat harus bantu.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39426,"Setelah diadakan tindjauan setjara politis terhadap djalan dan sifatnja gerombolan2 pengatjau jang berada di Djawa Tengah terdapat kesan, pada umumnja gerombolan2 tersebut terdiri dari beroeps pendjahat, atau orang2 jang mempunjai dasar pendjahat.","Setelah diadakan tinjauan secara politis terhadap jalan dan sifatnya gerombolan-gerombolan pengacau yang berada di Jawa Tengah terdapat kesan, pada umumnya gerombolan-gerombolan tersebut terdiri dari beroeps penjahat, atau orang-orang yang mempunyai dasar penjahat.","Setelah diadakan tinjauan secara politis terhadap jalan dan sifatnya gerombolan-gerombolan pengacau yang berada di Jawa Tengah terdapat kesan, pada umumnya gerombolan-gerombolan tersebut terdiri dari beroeps penjahat, atau orang-orang yang mempunyai dasar penjahat.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,251,2394,gen-1796647809-Vm0LWlTNO9NTA65fKUFN,2026-12-07T12:50:29+00:00,,"Informasi Artikel:
+- Judul Artikel: Biro Penerang Angk. Darat : Gerombolan2 di Djawa Tengah tidak actief
+
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 8/15/1952
+- Halaman: 3
+
+Teks:
+""Setelah diadakan tindjauan setjara politis terhadap djalan dan sifatnja gerombolan2 pengatjau jang berada di Djawa Tengah terdapat kesan, pada umumnja gerombolan2 tersebut terdiri dari beroeps pendjahat, atau orang2 jang mempunjai dasar pendjahat.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39438,"Sebagai Wakil Tibet jang pertama untuk Peking, Dalai Lama telah mengangkat satu2nja pendeta Lama jang mendjadi menteri Tibet, bernama Rampa Kalon.","Sebagai Wakil Tibet yang pertama untuk Peking, Dalai Lama telah mengangkat satu-satunya pendeta Lama yang menjadi menteri Tibet, bernama Rampa Kalon.","Sebagai Wakil Tibet yang pertama untuk Peking, Dalai Lama telah mengangkat satu-satunya pendeta Lama yang menjadi menteri Tibet, bernama Rampa Kalon.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,206,635,gen-1796647829-Yt0BYAPbHVS624GgRfu8,2026-12-07T12:50:34+00:00,,"Informasi Artikel:
+- Judul Artikel: Persetudjuan Tibet - RRT
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 8/15/1952
+- Halaman: 3
+
+Teks:
+""Sebagai Wakil Tibet jang pertama untuk Peking, Dalai Lama telah mengangkat satu2nja pendeta Lama jang mendjadi menteri Tibet, bernama Rampa Kalon.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39497,"Dari Taipeh (Formosa) akan dimasukkan 20.000 ton beras untuk Indonesia, Kapal Tiongkok Nasionalis jang pertama jg akan mengangkut 6000 ton dari 20.000 ton itu telah tiba kemarin dulu dipelabuhan Tg Perak Selebihnja 14.000 ton akan diangkut oleh 2 kapal Tiongkok Nasionalis jang lain dan menurut ,,Keng Po"" jang 14 000 ton itu akan diturunkan di Surabaja.","Dari Taipeh (Formosa) akan dimasukkan 20.000 ton beras untuk Indonesia, kapal Tiongkok Nasionalis yang pertama yang akan mengangkut 6.000 ton dari 20.000 ton itu telah tiba kemarin dulu di pelabuhan Tanjung Perak. Selebihnya 14.000 ton akan diangkut oleh 2 kapal Tiongkok Nasionalis yang lain dan menurut ""Keng Po"" yang 14.000 ton itu akan diturunkan di Surabaya.","Dari Taipeh (Formosa) akan dimasukkan 20.000 ton beras untuk Indonesia, kapal Tiongkok Nasionalis yang pertama yang akan mengangkut 6.000 ton dari 20.000 ton itu telah tiba kemarin dulu di pelabuhan Tanjung Perak. Selebihnya 14.000 ton akan diangkut oleh 2 kapal Tiongkok Nasionalis yang lain dan menurut ""Keng Po"" yang 14.000 ton itu akan diturunkan di Surabaya.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,288,3455,gen-1796647835-9eWIH81rBqlDjs7zOIH0,2026-12-07T12:51:04+00:00,,"Informasi Artikel:
+- Judul Artikel: Beras dari Formosa untuk Indonesia
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 8/15/1952
+- Halaman: 3
+
+Teks:
+""Dari Taipeh (Formosa) akan dimasukkan 20.000 ton beras untuk Indonesia, Kapal Tiongkok Nasionalis jang pertama jg akan mengangkut 6000 ton dari 20.000 ton itu telah tiba kemarin dulu dipelabuhan Tg Perak Selebihnja 14.000 ton akan diangkut oleh 2 kapal Tiongkok Nasionalis jang lain dan menurut ,,Keng Po"" jang 14 000 ton itu akan diturunkan di Surabaja.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39064,Pemerintah Amerika Serikat telah menjetudjui rentjana jang akan dilaksanakan oleh 18 kongsi minyak Amerika untuk memperbesar produksi minyak diluar negeri guna mengatasi kekurangan minyak jang dialami oleh seluruh dunia berkenaan dengan timbulnja pertikaian minyak antara Inggeris dan Iran Bebas dari undang2 anti-trust.,Pemerintah Amerika Serikat telah menyetujui rencana yang akan dilaksanakan oleh 18 kongsi minyak Amerika untuk memperbesar produksi minyak di luar negeri guna mengatasi kekurangan minyak yang dialami oleh seluruh dunia berkenaan dengan timbulnya pertikaian minyak antara Inggris dan Iran bebas dari undang-undang antitrust.,Pemerintah Amerika Serikat telah menyetujui rencana yang akan dilaksanakan oleh 18 kongsi minyak Amerika untuk memperbesar produksi minyak di luar negeri guna mengatasi kekurangan minyak yang dialami oleh seluruh dunia berkenaan dengan timbulnya pertikaian minyak antara Inggris dan Iran bebas dari undang-undang antitrust.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,248,6883,gen-1796647864-lCDGnsSpyRjnnRoBx0qy,2026-12-07T12:51:54+00:00,,"Informasi Artikel:
+- Judul Artikel: Usaha kongsi2 minjak USA diluar negeri Indonesia masuk retjana
+- Koran: Kedaulatan rakjat
+- Tanggal Publikasi: 8/6/1951
+- Halaman: 3
+
+Teks:
+""Pemerintah Amerika Serikat telah menjetudjui rentjana jang akan dilaksanakan oleh 18 kongsi minyak Amerika untuk memperbesar produksi minyak diluar negeri guna mengatasi kekurangan minyak jang dialami oleh seluruh dunia berkenaan dengan timbulnja pertikaian minyak antara Inggeris dan Iran Bebas dari undang2 anti-trust.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39074,"Menurut kabar2 jang diterima di Brisbane sebuah sampan Djepang jang bermotor dan berlajar tjepat, 3 minggu jang lalu telah mendatangi dan merampok perkebunan kepunjaan orang Australi jang letaknja di pulau2 Inniengo, kira2 200 mil sebelah barat-laut pulau Manus (pantal utara Irian Timur).","Menurut kabar-kabar yang diterima di Brisbane sebuah sampan Jepang yang bermotor dan berlayar cepat, 3 minggu yang lalu telah mendatangi dan merampok perkebunan kepunyaan orang Australi yang letaknya di pulau-pulau Inniengo, kira-kira 200 mil sebelah barat laut pulau Manus (pantai utara Irian Timur).","Menurut kabar-kabar yang diterima di Brisbane sebuah sampan Jepang yang bermotor dan berlayar cepat, 3 minggu yang lalu telah mendatangi dan merampok perkebunan kepunyaan orang Australi yang letaknya di pulau-pulau Inniengo, kira-kira 200 mil sebelah barat laut pulau Manus (pantai utara Irian Timur).",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,256,8347,gen-1796647915-PcnH7NC99pTp5VTLQMU0,2026-12-07T12:52:58+00:00,,"Informasi Artikel:
+- Judul Artikel: Badjak laut Djepang merampok perkebunan Australia
+- Koran: Kedaulatan rakjat
+- Tanggal Publikasi: 8/6/1951
+- Halaman: 3
+
+Teks:
+""Menurut kabar2 jang diterima di Brisbane sebuah sampan Djepang jang bermotor dan berlajar tjepat, 3 minggu jang lalu telah mendatangi dan merampok perkebunan kepunjaan orang Australi jang letaknja di pulau2 Inniengo, kira2 200 mil sebelah barat-laut pulau Manus (pantal utara Irian Timur).""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39124,Kabar itu diduga berdasar kepada perkundjungan Menteri L N.Burma Thakin di New Delhi baru2 ini tapi mengenai hal itu Pemerintah India belum dapat keterangan resmi Diduga djuga bahwa P M.Burma mengemukakan soal tersebut telah mengadakan pehubungan dengan P M Indonesia Demikian AFP.,"Kabar itu diduga berdasar kepada perkunjungan Menteri LN Burma Thakin di New Delhi baru-baru ini, tapi mengenai hal itu Pemerintah India belum dapat keterangan resmi. Diduga juga bahwa PM Burma mengemukakan soal tersebut telah mengadakan perhubungan dengan PM Indonesia. Demikian AFP.","Kabar itu diduga berdasar kepada perkunjungan Menteri LN Burma Thakin di New Delhi baru-baru ini, tapi mengenai hal itu Pemerintah India belum dapat keterangan resmi. Diduga juga bahwa PM Burma mengemukakan soal tersebut telah mengadakan perhubungan dengan PM Indonesia. Demikian AFP.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,250,3931,gen-1796647978-APeVbbtOK7t1sXP7NDUU,2026-12-07T12:53:33+00:00,,"Informasi Artikel:
+- Judul Artikel: Masalah Kashmir: Keterangan Indonesia terlalu spekulatip Hasil kundjungan Thakin Nu?
+- Koran: Kedaulatan rakjat
+- Tanggal Publikasi: 8/6/1951
+- Halaman: 3
+
+Teks:
+""Kabar itu diduga berdasar kepada perkundjungan Menteri L N.Burma Thakin di New Delhi baru2 ini tapi mengenai hal itu Pemerintah India belum dapat keterangan resmi Diduga djuga bahwa P M.Burma mengemukakan soal tersebut telah mengadakan pehubungan dengan P M Indonesia Demikian AFP.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39127,"Telah dikabarkan kemarin dulu konperensi antara Birma, Indonesia dan India mengenai perdjandjian perdamaian dengan Djepang itu menurut rentjanan akan diadakan di Rangoon 7 Agustus, delegasi Indonesia akan dipimpin oleh Menteri L N Mr Subardjo.","Telah dikabarkan kemarin dulu konferensi antara Birma, Indonesia dan India mengenai perjanjian perdamaian dengan Jepang itu menurut rencana akan diadakan di Rangoon 7 Agustus, delegasi Indonesia akan dipimpin oleh Menteri L.N. Mr. Subardjo.","Telah dikabarkan kemarin dulu konferensi antara Birma, Indonesia dan India mengenai perjanjian perdamaian dengan Jepang itu menurut rencana akan diadakan di Rangoon 7 Agustus, delegasi Indonesia akan dipimpin oleh Menteri L.N. Mr. Subardjo.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,244,12869,gen-1796648013-768mD5bXU6lb5caOPuWn,2026-12-07T12:55:08+00:00,,"Informasi Artikel:
+- Judul Artikel: Masalah Kashmir: Keterangan Indonesia terlalu spekulatip Hasil kundjungan Thakin Nu?
+- Koran: Kedaulatan rakjat
+- Tanggal Publikasi: 8/6/1951
+- Halaman: 3
+
+Teks:
+""Telah dikabarkan kemarin dulu konperensi antara Birma, Indonesia dan India mengenai perdjandjian perdamaian dengan Djepang itu menurut rentjanan akan diadakan di Rangoon 7 Agustus, delegasi Indonesia akan dipimpin oleh Menteri L N Mr Subardjo.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39519,"Agar sesuatu bangunan dapat dipertanggung djawabkan kepada jang berwadjib, maka sidang dapat menjetudjui diadakannja Komisi Tehnik, jang berkewadjiban memeriksa semua pekerdjaan2 jang telah selesai diselenggarakan oleh atau dibawah pengawasan Djawatan Pekerdjaan Umum Kabupaten jg blajanja mentjapai atau melebihi batas2 tertentu Supaja didirikan SMP Negeri.","Agar sesuatu bangunan dapat dipertanggungjawabkan kepada yang berwajib, maka sidang dapat menyetujui diadakannya Komisi Teknik, yang berkewajiban memeriksa semua pekerjaan-pekerjaan yang telah selesai diselenggarakan oleh atau di bawah pengawasan Jawatan Pekerjaan Umum Kabupaten yang belanjanya mencapai atau melebihi batas-batas tertentu Supaya didirikan SMP Negeri.","Agar sesuatu bangunan dapat dipertanggungjawabkan kepada yang berwajib, maka sidang dapat menyetujui diadakannya Komisi Teknik, yang berkewajiban memeriksa semua pekerjaan-pekerjaan yang telah selesai diselenggarakan oleh atau di bawah pengawasan Jawatan Pekerjaan Umum Kabupaten yang belanjanya mencapai atau melebihi batas-batas tertentu Supaya didirikan SMP Negeri.",google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,271,1018,gen-1796648110-34Gy2FCQ4rRQyhSjkJ7Q,2026-12-07T12:55:17+00:00,,"Informasi Artikel:
+- Judul Artikel: Karanganjar Sidang D.P.R.D.S: Nasib Bong Supit
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 9/1/1954
+- Halaman: 3
+
+Teks:
+""Agar sesuatu bangunan dapat dipertanggung djawabkan kepada jang berwadjib, maka sidang dapat menjetudjui diadakannja Komisi Tehnik, jang berkewadjiban memeriksa semua pekerdjaan2 jang telah selesai diselenggarakan oleh atau dibawah pengawasan Djawatan Pekerdjaan Umum Kabupaten jg blajanja mentjapai atau melebihi batas2 tertentu Supaja didirikan SMP Negeri.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."
+39540,Pemberantasan hama2 tersebut dikerdjakan dengan phospor atau dengan tjara beramai-ramai mengadakan gropjokan2 Pendapatan untuk Sanatorium Kepolisian.,Pemberantasan hama-hama tersebut dikerjakan dengan fosfor atau dengan cara beramai-ramai mengadakan gropyokan-gropyokan Pendapatan untuk Sanatorium Kepolisian.,Pemberantasan hama-hama tersebut dikerjakan dengan fosfor atau dengan cara beramai-ramai mengadakan gropyokan-gropyokan Pendapatan untuk Sanatorium Kepolisian.,google/gemini-3.8-flash,google/gemini-3.8-flash,Google,,stop,213,968,gen-1796648118-KyoFSqEZNZRTiLTYQ0od,2026-12-07T12:55:25+00:00,,"Informasi Artikel:
+- Judul Artikel: Tjilat Jap Pembrantasan Hama Tanaman
+- Koran: Kedaulatan Rakjat
+- Tanggal Publikasi: 9/1/1954
+- Halaman: 3
+
+Teks:
+""Pemberantasan hama2 tersebut dikerdjakan dengan phospor atau dengan tjara beramai-ramai mengadakan gropjokan2 Pendapatan untuk Sanatorium Kepolisian.""
+
+Tugas:
+Lakukan normalisasi teks tersebut, yaitu mengubah ejaan kalimat di atas dari ejaan lama (ejaan Soewandi) ke ejaan bahasa Indonesia yang berlaku sekarang.
+Selain mengganti ejaan, juga ganti bentuk huruf, kata dan singkatan ke bentuk modern (ejaan bahasa Indonesia yang disempurnakan) yang sama maknanya. 
+Jangan mengganti kata yang tidak sama maknanya, menambah atau menghapus kata sehingga makna berubah, mengubah susunan kalimat, atau mengubah nama orang dan tempat. Tuliskan hanya kalimat hasilnya."

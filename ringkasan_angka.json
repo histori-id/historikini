@@ -1,0 +1,210 @@
+{
+  "n_baris": 2145,
+  "distribusi_pemeriksa_1": {
+    "Sesuai": 0.9571,
+    "Sesuai dengan catatan": 0.0364,
+    "Tidak dapat dinilai": 0.0047,
+    "Tidak sesuai": 0.0019
+  },
+  "distribusi_pemeriksa_2": {
+    "Sesuai": 0.7319,
+    "Sesuai dengan catatan": 0.2522,
+    "Tidak sesuai": 0.0149,
+    "Tidak dapat dinilai": 0.0009
+  },
+  "n_dinilai_keduanya": 2145,
+  "kappa_semua_kelas": 0.0363,
+  "kecocokan_semua_kelas": 0.7203,
+  "kappa_biner_sesuai_vs_lainnya": 0.0497,
+  "kecocokan_biner_sesuai_vs_lainnya": 0.7263,
+  "kappa_makna_sama_vs_tidak": 0.1589,
+  "kecocokan_makna_sama_vs_tidak": 0.9814,
+  "tabel_silang": {
+    "Sesuai": {
+      "Sesuai": 1518,
+      "Sesuai dengan catatan": 48,
+      "Tidak dapat dinilai": 3,
+      "Tidak sesuai": 1
+    },
+    "Sesuai dengan catatan": {
+      "Sesuai": 511,
+      "Sesuai dengan catatan": 24,
+      "Tidak dapat dinilai": 5,
+      "Tidak sesuai": 1
+    },
+    "Tidak dapat dinilai": {
+      "Sesuai": 1,
+      "Sesuai dengan catatan": 0,
+      "Tidak dapat dinilai": 1,
+      "Tidak sesuai": 0
+    },
+    "Tidak sesuai": {
+      "Sesuai": 23,
+      "Sesuai dengan catatan": 6,
+      "Tidak dapat dinilai": 1,
+      "Tidak sesuai": 2
+    }
+  },
+  "prop_kalimat_diubah_aturan": 0.9627,
+  "n_baris_ketat_beda_terlindung": 402,
+  "n_reduplikasi_berakhiran": 93,
+  "n_kalimat_superskrip_2": 22,
+  "prop_identik_LLM_vs_rule": 0.0051,
+  "prop_identik_final_manusia_vs_rule": 0.0145,
+  "jarak_LLM_vs_rule_mean": 0.3541,
+  "jarak_LLM_vs_rule_median": 0.3478,
+  "n_kalimat_dikoreksi": 618,
+  "jarak_LLM_vs_rule_mean_dikoreksi": 0.3878,
+  "jarak_final_manusia_vs_rule_mean_dikoreksi": 0.206,
+  "prop_koreksi_lebih_dekat_ke_rule": 0.8528,
+  "jarak_LLM_per_label_p2": {
+    "Sesuai": {
+      "count": 1570,
+      "mean": 0.3414,
+      "median": 0.3333
+    },
+    "Sesuai dengan catatan": {
+      "count": 541,
+      "mean": 0.3862,
+      "median": 0.381
+    },
+    "Tidak dapat dinilai": {
+      "count": 2,
+      "mean": 0.5249,
+      "median": 0.5249
+    },
+    "Tidak sesuai": {
+      "count": 32,
+      "mean": 0.423,
+      "median": 0.3636
+    }
+  },
+  "mannwhitney_p2_sesuai_vs_catatan": {
+    "U": 356508.0,
+    "p": 2.4542586820579556e-08,
+    "n1": 1570,
+    "n2": 541
+  },
+  "top30_kata_rule_dihilangkan_LLM": [
+    [
+      "itu",
+      446
+    ],
+    [
+      "yg",
+      288
+    ],
+    [
+      "dalam",
+      187
+    ],
+    [
+      "tsb",
+      182
+    ],
+    [
+      "dengan",
+      172
+    ],
+    [
+      "telah",
+      133
+    ],
+    [
+      "dan",
+      127
+    ],
+    [
+      "pada",
+      120
+    ],
+    [
+      "untuk",
+      120
+    ],
+    [
+      "dari",
+      112
+    ],
+    [
+      "yang",
+      110
+    ],
+    [
+      "ini",
+      106
+    ],
+    [
+      "adalah",
+      105
+    ],
+    [
+      "akan",
+      103
+    ],
+    [
+      "demikian",
+      100
+    ],
+    [
+      "pula",
+      97
+    ],
+    [
+      "dgn",
+      97
+    ],
+    [
+      "oleh",
+      87
+    ],
+    [
+      "sekarang",
+      82
+    ],
+    [
+      "suatu",
+      82
+    ],
+    [
+      "tentang",
+      81
+    ],
+    [
+      "maka",
+      79
+    ],
+    [
+      "sovyet",
+      77
+    ],
+    [
+      "supaya",
+      76
+    ],
+    [
+      "yl",
+      72
+    ],
+    [
+      "2",
+      72
+    ],
+    [
+      "tadi",
+      71
+    ],
+    [
+      "mengatakan",
+      68
+    ],
+    [
+      "soal",
+      68
+    ],
+    [
+      "mengadakan",
+      67
+    ]
+  ]
+}
